@@ -1,0 +1,36 @@
+name: Update site
+
+on:
+  schedule:
+    - cron: "23 10 * * *"   # every day around 4-5am Central
+  workflow_dispatch:         # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the spreadsheet reader
+        run: pip install openpyxl==3.1.5
+      - name: Build the site data
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: python build/build_site.py
+      - name: Save changes
+        run: |
+          git config user.name "site-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json data/
+          git diff --cached --quiet || git commit -m "Update site data"
+          git push
