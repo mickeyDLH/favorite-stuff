@@ -1,0 +1,4793 @@
+{
+"updated":"2026-12-09",
+"entries":[
+{
+"date":"2026-12-05",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-12-02",
+"title":"You Can See Everything",
+"year":"2026",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2026-11-29",
+"title":"Avengers: Endgame",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-11-27",
+"title":"Psycho",
+"year":"1960",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-11-22",
+"title":"Nirvanna the Band the Show the Movie",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-11-22",
+"title":"Back to the Future",
+"year":"1985",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-11-20",
+"title":"About Time",
+"year":"2013",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-11-18",
+"title":"Marie Antoinette",
+"year":"2006",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-11-17",
+"title":"The Wolf of Wall Street",
+"year":"2013",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-11-16",
+"title":"Once Upon a Time... in Hollywood",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-11-15",
+"title":"The End of Oak Street",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-11-15",
+"title":"Wild Horse Nine",
+"year":"2026",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2026-11-14",
+"title":"Godzilla Minus Zero",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-11-13",
+"title":"The Dropout",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-10-29",
+"title":"Videodrome",
+"year":"1983",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-10-28",
+"title":"Buddy",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-10-26",
+"title":"The Christophers",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-10-22",
+"title":"You Can See Everything",
+"year":"2026",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2026-10-22",
+"title":"Carrie",
+"year":"2026",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2026-10-18",
+"title":"Primetime",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-10-15",
+"title":"Us",
+"year":"2019",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-10-14",
+"title":"Teenage Sex and Death at Camp Miasma",
+"year":"2026",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2026-10-10",
+"title":"The Ring",
+"year":"2002",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-10-07",
+"title":"Resident Evil",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-10-03",
+"title":"The Invite",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-10-03",
+"title":"Project Hail Mary",
+"year":"2026",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-10-02",
+"title":"Nosferatu",
+"year":"2024",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-09-25",
+"title":"Lincoln",
+"year":"2012",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2026-09-19",
+"title":"Coyote vs. Acme",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-09-15",
+"title":"Incendies",
+"year":"2010",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-09-13",
+"title":"BlackBerry",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-09-12",
+"title":"Ford v Ferrari",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-08-31",
+"title":"Spider-Man: No Way Home",
+"year":"2021",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-08-30",
+"title":"Spider-Man: Brand New Day",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-08-25",
+"title":"Nope",
+"year":"2022",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-08-22",
+"title":"Teenage Sex and Death at Camp Miasma",
+"year":"2026",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2026-08-14",
+"title":"The Odyssey",
+"year":"2026",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-08-13",
+"title":"Louis Theroux: Inside the Manosphere",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-08-06",
+"title":"Obsession",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-08-04",
+"title":"Spider-Man: Into the Spider-Verse",
+"year":"2018",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-07-31",
+"title":"The Odyssey",
+"year":"2026",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-07-16",
+"title":"The Odyssey",
+"year":"2026",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2026-07-10",
+"title":"Leviticus",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-07-07",
+"title":"Mother Mary",
+"year":"2026",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2026-07-07",
+"title":"The Plague",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-07-02",
+"title":"Roofman",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-06-30",
+"title":"Blue Heron",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-06-21",
+"title":"Blade Runner",
+"year":"1982",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-06-19",
+"title":"Obsession",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-06-19",
+"title":"Weapons",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-06-18",
+"title":"I Saw the TV Glow",
+"year":"2024",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-06-17",
+"title":"Disclosure Day",
+"year":"2026",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-06-15",
+"title":"Disclosure Day",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-06-06",
+"title":"The Grand Budapest Hotel",
+"year":"2014",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2026-06-04",
+"title":"Send Help",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-05-29",
+"title":"Backrooms",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-05-28",
+"title":"Redux Redux",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-05-22",
+"title":"Howl's Moving Castle",
+"year":"2004",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-05-16",
+"title":"The Boy and the Heron",
+"year":"2023",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-05-14",
+"title":"Spirited Away",
+"year":"2001",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-04-26",
+"title":"Paralyzed by Hope: The Maria Bamford Story",
+"year":"2026",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2026-04-16",
+"title":"No Other Choice",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-04-08",
+"title":"Moon",
+"year":"2009",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-04-03",
+"title":"The Drama",
+"year":"2026",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2026-03-22",
+"title":"Licorice Pizza",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-03-22",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2026-03-20",
+"title":"Project Hail Mary",
+"year":"2026",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-03-15",
+"title":"Nirvanna the Band the Show the Movie",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-03-08",
+"title":"Hamnet",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-03-04",
+"title":"Kill Bill: Vol. 2",
+"year":"2004",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-03-01",
+"title":"Barton Fink",
+"year":"1991",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-03-01",
+"title":"The Northman",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-03-01",
+"title":"Wake Up Dead Man",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-02-28",
+"title":"Birth",
+"year":"2004",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-02-22",
+"title":"28 Years Later: The Bone Temple",
+"year":"2026",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-02-21",
+"title":"28 Years Later",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-02-16",
+"title":"You Were Never Really Here",
+"year":"2017",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-02-16",
+"title":"We Need to Talk About Kevin",
+"year":"2011",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-02-15",
+"title":"Pan's Labyrinth",
+"year":"2006",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-02-15",
+"title":"Se7en",
+"year":"1995",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2026-02-01",
+"title":"One Battle After Another",
+"year":"2025",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2026-01-29",
+"title":"Hedda",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2026-01-24",
+"title":"The Lord of the Rings: The Fellowship of the Ring",
+"year":"2001",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2026-01-20",
+"title":"The Secret Agent",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2026-01-06",
+"title":"O Brother, Where Art Thou?",
+"year":"2000",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-12-25",
+"title":"Marty Supreme",
+"year":"2025",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-12-24",
+"title":"8 Mile",
+"year":"2002",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-12-24",
+"title":"The Shawshank Redemption",
+"year":"1994",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-12-23",
+"title":"Sorry, Baby",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-12-23",
+"title":"Train Dreams",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-12-23",
+"title":"Mad Max: Fury Road",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-12-22",
+"title":"Task",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-12-20",
+"title":"Bugonia",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-12-19",
+"title":"If I Had Legs I'd Kick You",
+"year":"2025",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2025-12-14",
+"title":"KPop Demon Hunters",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-12-10",
+"title":"Die My Love",
+"year":"2025",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-12-07",
+"title":"Pulp Fiction",
+"year":"1994",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-11-28",
+"title":"Wake Up Dead Man",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-11-26",
+"title":"Ad Astra",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-11-23",
+"title":"The Shining",
+"year":"1980",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-11-22",
+"title":"Predator: Badlands",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-11-22",
+"title":"Sisu",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-11-21",
+"title":"Gone Girl",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-11-17",
+"title":"The Hurt Locker",
+"year":"2008",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-11-12",
+"title":"Election",
+"year":"1999",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-11-08",
+"title":"Whiplash",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-10-31",
+"title":"Scream",
+"year":"1996",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-10-21",
+"title":"The Monkey",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-10-21",
+"title":"The Perfect Neighbor",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-10-17",
+"title":"The Fly",
+"year":"1986",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-10-17",
+"title":"Green Room",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-10-15",
+"title":"The Thing",
+"year":"1982",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-10-15",
+"title":"Together",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-10-12",
+"title":"Night of the Living Dead",
+"year":"1968",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-10-12",
+"title":"Shutter Island",
+"year":"2010",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-10-07",
+"title":"Brokeback Mountain",
+"year":"2005",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-10-05",
+"title":"One Battle After Another",
+"year":"2025",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-10-03",
+"title":"Edge of Tomorrow",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-09-28",
+"title":"One Battle After Another",
+"year":"2025",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-09-23",
+"title":"A.I. Artificial Intelligence",
+"year":"2001",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-09-23",
+"title":"Children of Men",
+"year":"2006",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-09-23",
+"title":"Kill Bill: Vol. 1",
+"year":"2003",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-09-22",
+"title":"Close Encounters of the Third Kind",
+"year":"1977",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-09-15",
+"title":"Weapons",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-09-12",
+"title":"The Social Network",
+"year":"2010",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-09-09",
+"title":"Glass Onion",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-08-20",
+"title":"Jurassic Park",
+"year":"1993",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-08-16",
+"title":"Black Bag",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-08-13",
+"title":"It's Never Over, Jeff Buckley",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-08-08",
+"title":"Groundhog Day",
+"year":"1993",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-08-04",
+"title":"Dazed and Confused",
+"year":"1993",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-08-01",
+"title":"Inception",
+"year":"2010",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-07-31",
+"title":"Hanna",
+"year":"2011",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-07-30",
+"title":"The Big Lebowski",
+"year":"1998",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-07-26",
+"title":"Hereditary",
+"year":"2018",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-25",
+"title":"The Life of Chuck",
+"year":"2024",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-07-23",
+"title":"Eddington",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-07-23",
+"title":"Primer",
+"year":"2004",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-23",
+"title":"Raising Arizona",
+"year":"1987",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-07-20",
+"title":"The Phoenician Scheme",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-07-17",
+"title":"Jaws",
+"year":"1975",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-13",
+"title":"Superman",
+"year":"2025",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-07-12",
+"title":"Bottoms",
+"year":"2023",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-04",
+"title":"Tenet",
+"year":"2020",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-07-04",
+"title":"Get Out",
+"year":"2017",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-04",
+"title":"High Fidelity",
+"year":"2000",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-07-03",
+"title":"Beau Is Afraid",
+"year":"2023",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-07-03",
+"title":"Babylon",
+"year":"2022",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-27",
+"title":"28 Years Later",
+"year":"2025",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-26",
+"title":"The Master",
+"year":"2012",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-23",
+"title":"Avengers: Endgame",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-23",
+"title":"Suspiria",
+"year":"2018",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-22",
+"title":"Mission: Impossible – Fallout",
+"year":"2018",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-22",
+"title":"28 Years Later",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-06-22",
+"title":"Avengers: Infinity War",
+"year":"2018",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-21",
+"title":"Spider-Man: Homecoming",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-06-20",
+"title":"Rogue One: A Star Wars Story",
+"year":"2016",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-06-19",
+"title":"Malcolm X",
+"year":"1992",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-06-18",
+"title":"Midsommar",
+"year":"2019",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-18",
+"title":"Boogie Nights",
+"year":"1997",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-17",
+"title":"Friendship",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-06-15",
+"title":"Rushmore",
+"year":"1998",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-06",
+"title":"Sinners",
+"year":"2025",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-06-01",
+"title":"Fargo",
+"year":"1996",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-05-30",
+"title":"Bring Her Back",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-05-19",
+"title":"Ocean's Thirteen",
+"year":"2007",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-05-15",
+"title":"The Handmaiden",
+"year":"2016",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-05-14",
+"title":"Presence",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-05-11",
+"title":"Sing Sing",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-05-09",
+"title":"Ocean's Twelve",
+"year":"2004",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-04-23",
+"title":"Sinners",
+"year":"2025",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-04-20",
+"title":"Arrival",
+"year":"2016",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-04-20",
+"title":"Burn After Reading",
+"year":"2008",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-17",
+"title":"Hard Truths",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-16",
+"title":"Black Mirror: Plaything",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-16",
+"title":"Black Mirror: Eulogy",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-16",
+"title":"Black Mirror: USS Callister – Into Infinity",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-15",
+"title":"Black Mirror: Hotel Reverie",
+"year":"2025",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-04-15",
+"title":"Midnight Mass",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-04-02",
+"title":"Don't Look Up",
+"year":"2021",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-04-01",
+"title":"Sicario",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-30",
+"title":"Blade Runner",
+"year":"1982",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-29",
+"title":"Star Trek: First Contact",
+"year":"1996",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-29",
+"title":"Snowpiercer",
+"year":"2013",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-03-28",
+"title":"The People's Joker",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-03-28",
+"title":"Sicario",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-28",
+"title":"Saving Private Ryan",
+"year":"1998",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-03-27",
+"title":"Adolescence",
+"year":"2025",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2025-03-23",
+"title":"The Usual Suspects",
+"year":"1995",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-22",
+"title":"Ocean's Eleven",
+"year":"2001",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-03-15",
+"title":"Parasite",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-05",
+"title":"The Mask",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-03-01",
+"title":"Interstellar",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-03-01",
+"title":"Inherent Vice",
+"year":"2014",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-27",
+"title":"West Side Story",
+"year":"2021",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-02-23",
+"title":"Schindler's List",
+"year":"1993",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-02-23",
+"title":"Problemista",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-02-22",
+"title":"Anora",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-22",
+"title":"A Different Man",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-02-22",
+"title":"The Lord of the Rings: The Return of the King",
+"year":"2003",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-02-21",
+"title":"Nickel Boys",
+"year":"2024",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-02-21",
+"title":"I'm Still Here",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-20",
+"title":"A Lien",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-02-20",
+"title":"I'm Not a Robot",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-19",
+"title":"Challengers",
+"year":"2024",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-02-18",
+"title":"The Beast",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2025-02-18",
+"title":"Raiders of the Lost Ark",
+"year":"1981",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-02-18",
+"title":"Flow",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-17",
+"title":"Kneecap",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-16",
+"title":"The Redeem Team",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-02-13",
+"title":"Dune: Part Two",
+"year":"2024",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2025-02-10",
+"title":"Spider-Man: Across the Spider-Verse",
+"year":"2023",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2025-02-10",
+"title":"Leave the World Behind",
+"year":"2023",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2025-02-09",
+"title":"Speed",
+"year":"1994",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-02-01",
+"title":"The Lord of the Rings: The Two Towers",
+"year":"2002",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2025-01-31",
+"title":"The Brutalist",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-01-22",
+"title":"A Real Pain",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-01-19",
+"title":"Nosferatu",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-01-11",
+"title":"Hundreds of Beavers",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-01-04",
+"title":"The Wild Robot",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2025-01-01",
+"title":"Ricky Jay and His 52 Assistants",
+"year":"1996",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2025-01-01",
+"title":"The Last Dance",
+"year":"2020",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-12-29",
+"title":"Babygirl",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-12-14",
+"title":"Children of Men",
+"year":"2006",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-12-13",
+"title":"The Lord of the Rings: The Fellowship of the Ring",
+"year":"2001",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-12-13",
+"title":"Civil War",
+"year":"2024",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-11-27",
+"title":"The Martian",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-11-17",
+"title":"Heretic",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-11-17",
+"title":"The Substance",
+"year":"2024",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-11-15",
+"title":"Rebel Ridge",
+"year":"2024",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-11-11",
+"title":"Kinds of Kindness",
+"year":"2024",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-11-11",
+"title":"Dìdi (弟弟)",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-11-09",
+"title":"The Lego Batman Movie",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-11-01",
+"title":"Inheritance",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-11-01",
+"title":"Never Not Yours",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-11-01",
+"title":"If I Tell You",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-11-01",
+"title":"Village Keeper",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-27",
+"title":"I Saw the TV Glow",
+"year":"2024",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-10-26",
+"title":"Will & Harper",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-25",
+"title":"The Fall Guy",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-23",
+"title":"Cuckoo",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-17",
+"title":"I Saw the TV Glow",
+"year":"2024",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-10-16",
+"title":"Midsommar",
+"year":"2019",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-10-15",
+"title":"Alien",
+"year":"1979",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-10-14",
+"title":"Possession",
+"year":"1981",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-10-13",
+"title":"Caddo Lake",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-10-13",
+"title":"A Quiet Place: Day One",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-09",
+"title":"Nosferatu",
+"year":"1922",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-10-03",
+"title":"Oculus",
+"year":"2013",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-09-20",
+"title":"Rebel Ridge",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-09-09",
+"title":"Lost Highway",
+"year":"1997",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-08-26",
+"title":"Twin Peaks: The Missing Pieces",
+"year":"2014",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-08-18",
+"title":"Dawn of the Planet of the Apes",
+"year":"2014",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-08-17",
+"title":"Furiosa: A Mad Max Saga",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-08-12",
+"title":"The Straight Story",
+"year":"1999",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-08-09",
+"title":"Long Shot",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-08-05",
+"title":"Her",
+"year":"2013",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-08-05",
+"title":"Little Women",
+"year":"2019",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-08-04",
+"title":"The Quick and the Dead",
+"year":"1995",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-07-31",
+"title":"Dog Day Afternoon",
+"year":"1975",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-07-31",
+"title":"12 Angry Men",
+"year":"1957",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-07-27",
+"title":"Girls State",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-07-20",
+"title":"Coreys",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-07-19",
+"title":"The Iron Claw",
+"year":"2023",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-07-16",
+"title":"Longlegs",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-07-12",
+"title":"Hit Man",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-06-30",
+"title":"Bones and All",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-06-30",
+"title":"Call Me by Your Name",
+"year":"2017",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-06-30",
+"title":"Napoleon",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-06-30",
+"title":"There Will Be Blood",
+"year":"2007",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-06-19",
+"title":"Dream Scenario",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-06-16",
+"title":"American Fiction",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-06-14",
+"title":"The Iron Claw",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-06-12",
+"title":"Bottoms",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-06-12",
+"title":"Godzilla Minus One",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-06-10",
+"title":"Crouching Tiger, Hidden Dragon",
+"year":"2000",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-05-18",
+"title":"How to Blow Up a Pipeline",
+"year":"2022",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-05-18",
+"title":"Mad Max: Fury Road",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-05-06",
+"title":"Talk to Me",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-05-05",
+"title":"Paprika",
+"year":"2006",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-04-28",
+"title":"Challengers",
+"year":"2024",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-04-20",
+"title":"Civil War",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-04-20",
+"title":"Baby Reindeer",
+"year":"2024",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-04-14",
+"title":"Bodies Bodies Bodies",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-04-08",
+"title":"Twin Peaks: Fire Walk with Me",
+"year":"1992",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-04-04",
+"title":"Minnesota Mean",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-04-02",
+"title":"The Elephant Man",
+"year":"1980",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-03-29",
+"title":"All of Us Strangers",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-03-25",
+"title":"Anatomy of a Fall",
+"year":"2023",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-03-24",
+"title":"Eraserhead",
+"year":"1977",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-03-24",
+"title":"Mission: Impossible – Dead Reckoning",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-03-22",
+"title":"Dune: Part Two",
+"year":"2024",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-03-19",
+"title":"The Texas Chain Saw Massacre",
+"year":"1974",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2024-03-18",
+"title":"Nope",
+"year":"2022",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-03-18",
+"title":"Everything Everywhere All at Once",
+"year":"2022",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-03-18",
+"title":"Poor Things",
+"year":"2023",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-03-16",
+"title":"The Godfather",
+"year":"1972",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-03-16",
+"title":"The Royal Hotel",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-03-15",
+"title":"Love Lies Bleeding",
+"year":"2024",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-03-15",
+"title":"Infinity Pool",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-03-14",
+"title":"The Last Temptation of Christ",
+"year":"1988",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-03-10",
+"title":"Dune: Part Two",
+"year":"2024",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-03-06",
+"title":"True Grit",
+"year":"2010",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-03-04",
+"title":"Priscilla",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-29",
+"title":"Mad God",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-28",
+"title":"Anatomy of a Fall",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-27",
+"title":"Oppenheimer",
+"year":"2023",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-02-22",
+"title":"Phantom Thread",
+"year":"2017",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-02-20",
+"title":"Barbie",
+"year":"2023",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-02-19",
+"title":"The Witch",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-02-18",
+"title":"Men",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2024-02-11",
+"title":"Fargo",
+"year":"1996",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-02-08",
+"title":"Past Lives",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-07",
+"title":"Aftersun",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-06",
+"title":"The Zone of Interest",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-02-04",
+"title":"Out of Sight",
+"year":"1998",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2024-02-02",
+"title":"The Holdovers",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-02-01",
+"title":"Jackie Brown",
+"year":"1997",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2024-01-31",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2024-01-19",
+"title":"The Creator",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-01-19",
+"title":"Maestro",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-01-14",
+"title":"Poor Things",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2024-01-07",
+"title":"Oldboy",
+"year":"2003",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2024-01-05",
+"title":"Showing Up",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-12-25",
+"title":"Knock at the Cabin",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-12-10",
+"title":"Leave the World Behind",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-12-09",
+"title":"The Boy and the Heron",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2023-12-08",
+"title":"How to Blow Up a Pipeline",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-12-06",
+"title":"Die Hard",
+"year":"1988",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-12-01",
+"title":"May December",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-11-29",
+"title":"Indiana Jones and the Dial of Destiny",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-11-25",
+"title":"First Man",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-11-16",
+"title":"The Empty Man",
+"year":"2020",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-11-14",
+"title":"Blue Velvet",
+"year":"1986",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-11-12",
+"title":"The Killing of a Sacred Deer",
+"year":"2017",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2023-11-12",
+"title":"It Follows",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-11-10",
+"title":"Spider-Man: Across the Spider-Verse",
+"year":"2023",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2023-11-10",
+"title":"The Killer",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-11-09",
+"title":"Spider-Man: Across the Spider-Verse",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-11-05",
+"title":"The Fall of the House of Usher",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-10-28",
+"title":"Stop Making Sense",
+"year":"1984",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-10-24",
+"title":"Killers of the Flower Moon",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-10-23",
+"title":"The Curious Case of Benjamin Button",
+"year":"2008",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-10-10",
+"title":"Pearl",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-10-09",
+"title":"No One Will Save You",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-10-09",
+"title":"The Rat Catcher",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-10-09",
+"title":"The Swan",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-10-08",
+"title":"The Wonderful Story of Henry Sugar",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-10-06",
+"title":"40 Below: The Toughest Race in the World",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2023-10-05",
+"title":"Cue the Strings - A Film About Low",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-10-03",
+"title":"Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-09-22",
+"title":"Theater Camp",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2023-09-12",
+"title":"Drive",
+"year":"2011",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-09-10",
+"title":"Gone Girl",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-09-09",
+"title":"John Wick: Chapter 4",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-08-29",
+"title":"Under the Skin",
+"year":"2013",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-08-22",
+"title":"La La Land",
+"year":"2016",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2023-08-18",
+"title":"BEEF",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-08-16",
+"title":"Braveheart",
+"year":"1995",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-08-11",
+"title":"Are You There God? It's Me, Margaret.",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-08-10",
+"title":"Talk to Me",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-07-29",
+"title":"The Ballad of Buster Scruggs",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-07-27",
+"title":"Barbie",
+"year":"2023",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2023-07-26",
+"title":"Oppenheimer",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-07-22",
+"title":"Synecdoche, New York",
+"year":"2008",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-07-18",
+"title":"Sympathy for Mr. Vengeance",
+"year":"2002",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-07-18",
+"title":"Lady Vengeance",
+"year":"2005",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-07-17",
+"title":"Enemy",
+"year":"2013",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-07-17",
+"title":"Evil Dead Rise",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-07-14",
+"title":"Asteroid City",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-07-12",
+"title":"Jaws",
+"year":"1975",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2023-07-04",
+"title":"Bros",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-06-26",
+"title":"The Nice Guys",
+"year":"2016",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2023-06-23",
+"title":"Rye Lane",
+"year":"2023",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2023-06-18",
+"title":"The Royal Tenenbaums",
+"year":"2001",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2023-06-12",
+"title":"Evil Dead II",
+"year":"1987",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-06-03",
+"title":"Magic Mike's Last Dance",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-06-02",
+"title":"The Lego Batman Movie",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-05-04",
+"title":"Beau Is Afraid",
+"year":"2023",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-04-15",
+"title":"Almost Famous",
+"year":"2000",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2023-04-14",
+"title":"Babylon",
+"year":"2022",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2023-04-14",
+"title":"Crimes of the Future",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-04-13",
+"title":"2001: A Space Odyssey",
+"year":"1968",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-04-12",
+"title":"Master and Commander: The Far Side of the World",
+"year":"2003",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-04-12",
+"title":"Cast Away",
+"year":"2000",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-04-11",
+"title":"The Sting",
+"year":"1973",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-04-10",
+"title":"Annihilation",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-04-09",
+"title":"Men",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-04-04",
+"title":"Catch Me If You Can",
+"year":"2002",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-04-01",
+"title":"10 Cloverfield Lane",
+"year":"2016",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-03-31",
+"title":"Dungeons & Dragons: Honor Among Thieves",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-03-16",
+"title":"RRR",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-03-08",
+"title":"The Right to Read",
+"year":"2023",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-03-07",
+"title":"The Fabelmans",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-03-06",
+"title":"Ex Machina",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-02-21",
+"title":"Eternal Sunshine of the Spotless Mind",
+"year":"2004",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2023-02-20",
+"title":"The Grand Budapest Hotel",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-02-19",
+"title":"Armageddon Time",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-02-04",
+"title":"The Banshees of Inisherin",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-02-03",
+"title":"Swiss Army Man",
+"year":"2016",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2023-01-22",
+"title":"Hereditary",
+"year":"2018",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2023-01-20",
+"title":"Prey",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-01-16",
+"title":"Fleishman Is in Trouble",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-01-15",
+"title":"John Wick: Chapter 3 – Parabellum",
+"year":"2019",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2023-01-15",
+"title":"Nope",
+"year":"2022",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2023-01-13",
+"title":"Bodies Bodies Bodies",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-01-13",
+"title":"TÁR",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2023-01-01",
+"title":"No Country for Old Men",
+"year":"2007",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-12-28",
+"title":"Avatar: The Way of Water",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-12-26",
+"title":"Good Will Hunting",
+"year":"1997",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-12-25",
+"title":"Glass Onion",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-12-03",
+"title":"Logan Lucky",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-11-08",
+"title":"Romeo + Juliet",
+"year":"1996",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-11-06",
+"title":"Full Metal Jacket",
+"year":"1987",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-11-06",
+"title":"High Flying Bird",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-11-05",
+"title":"The Lost City of Z",
+"year":"2016",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-11-05",
+"title":"Barry Lyndon",
+"year":"1975",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-10-26",
+"title":"Get Out",
+"year":"2017",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2022-10-25",
+"title":"Barbarian",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-10-20",
+"title":"Speak No Evil",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-10-05",
+"title":"The Lost Boys",
+"year":"1987",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-10-04",
+"title":"Popstar: Never Stop Never Stopping",
+"year":"2016",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2022-09-26",
+"title":"C'mon C'mon",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-09-26",
+"title":"Licorice Pizza",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-09-26",
+"title":"The Unbearable Weight of Massive Talent",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-09-15",
+"title":"The Black Phone",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-09-14",
+"title":"Blade Runner 2049",
+"year":"2017",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-08-27",
+"title":"Logan",
+"year":"2017",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2022-08-27",
+"title":"GoodFellas",
+"year":"1990",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-08-25",
+"title":"Whiplash",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-08-21",
+"title":"A Clockwork Orange",
+"year":"1971",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-08-11",
+"title":"Se7en",
+"year":"1995",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-08-11",
+"title":"Prey",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-07-28",
+"title":"Nope",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-07-24",
+"title":"Everything Everywhere All at Once",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-06-22",
+"title":"RRR",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-06-19",
+"title":"The Girl with the Dragon Tattoo",
+"year":"2011",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-06-18",
+"title":"X",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-06-18",
+"title":"North by Northwest",
+"year":"1959",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-06-11",
+"title":"Terminator 2: Judgment Day",
+"year":"1991",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2022-05-21",
+"title":"Inside Man",
+"year":"2006",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-05-20",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-05-20",
+"title":"Tenet",
+"year":"2020",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-05-13",
+"title":"The French Dispatch of the Liberty, Kansas Evening Sun",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2022-05-06",
+"title":"Mulholland Drive",
+"year":"2001",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2022-04-27",
+"title":"Bad Axe",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-04-24",
+"title":"The Northman",
+"year":"2022",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-04-23",
+"title":"Last Night in Soho",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-04-18",
+"title":"Palm Springs",
+"year":"2020",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-04-17",
+"title":"Dunkirk",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-04-09",
+"title":"The Worst Person in the World",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-04-08",
+"title":"Looper",
+"year":"2012",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-04-04",
+"title":"Prisoners",
+"year":"2013",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2022-04-01",
+"title":"The Shawshank Redemption",
+"year":"1994",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-03-23",
+"title":"The Batman",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-03-12",
+"title":"Turning Red",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-03-11",
+"title":"West Side Story",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-03-08",
+"title":"Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-03-06",
+"title":"Licorice Pizza",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2022-02-23",
+"title":"Titane",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-02-22",
+"title":"The Last Duel",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-02-22",
+"title":"The Beatles: Get Back",
+"year":"2021",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2022-02-19",
+"title":"I Want You Back",
+"year":"2022",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-02-12",
+"title":"Nightmare Alley",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-02-12",
+"title":"The Green Knight",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-01-29",
+"title":"Minari",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-01-28",
+"title":"Shithouse",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-01-19",
+"title":"Pig",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2022-01-14",
+"title":"Lady Bird",
+"year":"2017",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2022-01-13",
+"title":"Station Eleven",
+"year":"2021",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2022-01-02",
+"title":"The Matrix Resurrections",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2022-01-01",
+"title":"Jennifer's Body",
+"year":"2009",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2022-01-01",
+"title":"Zola",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-12-31",
+"title":"Annette",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-12-31",
+"title":"The Lost Daughter",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-12-29",
+"title":"Don't Look Up",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-12-28",
+"title":"The Matrix Reloaded",
+"year":"2003",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-12-27",
+"title":"Spider-Man: No Way Home",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-12-23",
+"title":"I May Destroy You",
+"year":"2020",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2021-12-22",
+"title":"Hawkeye",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-12-19",
+"title":"The Power of the Dog",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-11-25",
+"title":"Spy",
+"year":"2015",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-11-24",
+"title":"Shang-Chi and the Legend of the Ten Rings",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-11-21",
+"title":"King Richard",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-11-14",
+"title":"If Beale Street Could Talk",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-11-06",
+"title":"Plus One",
+"year":"2019",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-11-04",
+"title":"Midsommar",
+"year":"2019",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-11-02",
+"title":"Silence",
+"year":"2016",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-11-01",
+"title":"Michael Clayton",
+"year":"2007",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2021-10-31",
+"title":"L.A. Confidential",
+"year":"1997",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-10-30",
+"title":"Scream 2",
+"year":"1997",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-10-30",
+"title":"Punch-Drunk Love",
+"year":"2002",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-10-29",
+"title":"Hard Eight",
+"year":"1996",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-10-25",
+"title":"Blood Simple",
+"year":"1984",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-10-23",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-10-16",
+"title":"Midnight Mass",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-10-10",
+"title":"Squid Game",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-09-24",
+"title":"American Psycho",
+"year":"2000",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-09-20",
+"title":"Spider-Man",
+"year":"2002",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-09-04",
+"title":"CODA",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-09-04",
+"title":"2001: A Space Odyssey",
+"year":"1968",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-08-22",
+"title":"The Suicide Squad",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-08-21",
+"title":"Stand by Me",
+"year":"1986",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-08-15",
+"title":"The Empty Man",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-08-07",
+"title":"The Sixth Sense",
+"year":"1999",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-08-06",
+"title":"Best in Show",
+"year":"2000",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-08-04",
+"title":"The Princess Bride",
+"year":"1987",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2021-07-28",
+"title":"Fear Street: 1978",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-07-26",
+"title":"Fear Street: 1994",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-07-17",
+"title":"Black Widow",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-07-15",
+"title":"Loki",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-07-11",
+"title":"Harry Potter and the Philosopher's Stone",
+"year":"2001",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-07-02",
+"title":"No Sudden Move",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-06-30",
+"title":"A.I. Artificial Intelligence",
+"year":"2001",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-06-30",
+"title":"Batman Forever",
+"year":"1995",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-06-26",
+"title":"Batman Returns",
+"year":"1992",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-06-26",
+"title":"Zodiac",
+"year":"2007",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-06-20",
+"title":"Let Them All Talk",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-06-12",
+"title":"In the Heights",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-06-05",
+"title":"Minding the Gap",
+"year":"2018",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-06-04",
+"title":"Mare of Easttown",
+"year":"2021",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2021-05-23",
+"title":"The Mitchells vs. the Machines",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-05-22",
+"title":"Batman",
+"year":"1989",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-05-21",
+"title":"Wolfwalkers",
+"year":"2020",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2021-05-10",
+"title":"Sneakers",
+"year":"1992",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-05-08",
+"title":"Memento",
+"year":"2000",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-05-08",
+"title":"Jojo Rabbit",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-05-07",
+"title":"Arrival",
+"year":"2016",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-05-07",
+"title":"Hot Rod",
+"year":"2007",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-04-30",
+"title":"Promising Young Woman",
+"year":"2020",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-04-29",
+"title":"Star Trek VI: The Undiscovered Country",
+"year":"1991",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-04-25",
+"title":"Ma Rainey's Black Bottom",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-04-24",
+"title":"Two Distant Strangers",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-04-20",
+"title":"Minority Report",
+"year":"2002",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-04-19",
+"title":"The Prestige",
+"year":"2006",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-04-09",
+"title":"Barb & Star Go to Vista Del Mar",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-04-03",
+"title":"The Invitation",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-04-02",
+"title":"Godzilla vs. Kong",
+"year":"2021",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-03-28",
+"title":"No Country for Old Men",
+"year":"2007",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2021-03-28",
+"title":"The Old Guard",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-03-27",
+"title":"Interstellar",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-03-20",
+"title":"Uncut Gems",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-03-20",
+"title":"Attack the Block",
+"year":"2011",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-03-19",
+"title":"Another Round",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-03-18",
+"title":"Taxi Driver",
+"year":"1976",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-03-16",
+"title":"Derek DelGaudio's In & of Itself",
+"year":"2020",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2021-03-13",
+"title":"Bad Education",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-03-07",
+"title":"WandaVision",
+"year":"2021",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-02-28",
+"title":"Burning",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-02-26",
+"title":"Shutter Island",
+"year":"2010",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-02-20",
+"title":"Nomadland",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-02-18",
+"title":"Derek DelGaudio's In & of Itself",
+"year":"2020",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-02-16",
+"title":"The Dark Knight Rises",
+"year":"2012",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2021-02-14",
+"title":"Blue Ruin",
+"year":"2013",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-02-13",
+"title":"Se7en",
+"year":"1995",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-02-13",
+"title":"Margaret",
+"year":"2011",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-02-12",
+"title":"Judas and the Black Messiah",
+"year":"2021",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2021-01-30",
+"title":"The Dark Knight",
+"year":"2008",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-30",
+"title":"Guardians of the Galaxy",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-29",
+"title":"Django Unchained",
+"year":"2012",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-25",
+"title":"Nightcrawler",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-23",
+"title":"The Prestige",
+"year":"2006",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-01-22",
+"title":"Rashomon",
+"year":"1950",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-01-22",
+"title":"Boogie Nights",
+"year":"1997",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2021-01-21",
+"title":"Tenet",
+"year":"2020",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-21",
+"title":"Possessor",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-01-20",
+"title":"Lovers Rock",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-01-20",
+"title":"Dick Johnson Is Dead",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-01-13",
+"title":"Pulp Fiction",
+"year":"1994",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2021-01-09",
+"title":"Paranormal Activity 3",
+"year":"2011",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2021-01-05",
+"title":"Soul",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2021-01-02",
+"title":"The Truman Show",
+"year":"1998",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2021-01-01",
+"title":"The Social Network",
+"year":"2010",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-12-28",
+"title":"Free Solo",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-12-27",
+"title":"Fight Club",
+"year":"1999",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-12-25",
+"title":"Moneyball",
+"year":"2011",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-12-24",
+"title":"Tenet",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-12-23",
+"title":"Black Christmas",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-12-12",
+"title":"Creed",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-12-07",
+"title":"Zoolander",
+"year":"2001",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-12-05",
+"title":"Sound of Metal",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-12-05",
+"title":"22 Jump Street",
+"year":"2014",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-12-04",
+"title":"Doctor Sleep",
+"year":"2019",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-12-04",
+"title":"Mank",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-12-03",
+"title":"Pulp Fiction",
+"year":"1994",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-12-03",
+"title":"Contagion",
+"year":"2011",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-12-03",
+"title":"Never Rarely Sometimes Always",
+"year":"2020",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2020-11-28",
+"title":"21 Jump Street",
+"year":"2012",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-11-27",
+"title":"Inglourious Basterds",
+"year":"2009",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-26",
+"title":"Logan Lucky",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-26",
+"title":"Bridesmaids",
+"year":"2011",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-26",
+"title":"Mission: Impossible – Rogue Nation",
+"year":"2015",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-11-25",
+"title":"Donnie Darko",
+"year":"2001",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-23",
+"title":"High Fidelity",
+"year":"2000",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-11-22",
+"title":"The Queen's Gambit",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-11-21",
+"title":"Aliens",
+"year":"1986",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-20",
+"title":"Super 8",
+"year":"2011",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-11-13",
+"title":"Thor: Ragnarok",
+"year":"2017",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-11-07",
+"title":"The Master",
+"year":"2012",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2020-10-31",
+"title":"Scream",
+"year":"1996",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-10-21",
+"title":"Host",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-10-20",
+"title":"The Trial of the Chicago 7",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-10-18",
+"title":"Hell House LLC",
+"year":"2015",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-10-09",
+"title":"The Truman Show",
+"year":"1998",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-09-30",
+"title":"Kill Bill: Vol. 2",
+"year":"2004",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-09-26",
+"title":"Being John Malkovich",
+"year":"1999",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-09-25",
+"title":"Kill Bill: Vol. 1",
+"year":"2003",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-09-10",
+"title":"The Babysitter: Killer Queen",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-09-06",
+"title":"John Wick",
+"year":"2014",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-09-04",
+"title":"Swallow",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-09-03",
+"title":"Da 5 Bloods",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-09-03",
+"title":"The Assistant",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-08-31",
+"title":"Boys State",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-08-12",
+"title":"The Last Black Man in San Francisco",
+"year":"2019",
+"rating":4.5,
+"rewatch":false
+},
+{
+"date":"2020-08-02",
+"title":"Jojo Rabbit",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-07-31",
+"title":"Scott Pilgrim vs. the World",
+"year":"2010",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-07-30",
+"title":"The Dark Knight",
+"year":"2008",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-07-19",
+"title":"What If",
+"year":"2013",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-07-16",
+"title":"The Heat",
+"year":"2013",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-07-11",
+"title":"Palm Springs",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-07-07",
+"title":"Magnolia",
+"year":"1999",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2020-07-03",
+"title":"Hamilton",
+"year":"2020",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2020-07-02",
+"title":"Star Wars: The Force Awakens",
+"year":"2015",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-06-30",
+"title":"Ad Astra",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-06-25",
+"title":"Shirley",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-06-22",
+"title":"The Invisible Man",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-06-21",
+"title":"Casino Royale",
+"year":"2006",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-06-01",
+"title":"Overlord",
+"year":"2018",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-05-27",
+"title":"Her Smell",
+"year":"2018",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-05-11",
+"title":"Sinister",
+"year":"2012",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-05-10",
+"title":"Ocean's Thirteen",
+"year":"2007",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-05-07",
+"title":"Minding the Gap",
+"year":"2018",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2020-05-02",
+"title":"Beastie Boys Story",
+"year":"2020",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-04-29",
+"title":"Alien",
+"year":"1979",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-04-27",
+"title":"The Girl with All the Gifts",
+"year":"2016",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-04-26",
+"title":"Shaun of the Dead",
+"year":"2004",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-04-23",
+"title":"Inglourious Basterds",
+"year":"2009",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-04-23",
+"title":"Get Out",
+"year":"2017",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2020-04-21",
+"title":"Midsommar",
+"year":"2019",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2020-04-20",
+"title":"The Witch",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2020-04-18",
+"title":"Us",
+"year":"2019",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-04-15",
+"title":"Train to Busan",
+"year":"2016",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-04-12",
+"title":"Devs",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-04-12",
+"title":"Onward",
+"year":"2020",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-04-12",
+"title":"28 Days Later",
+"year":"2002",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-04-08",
+"title":"Doctor Sleep",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-04-06",
+"title":"The Shining",
+"year":"1980",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-04-03",
+"title":"Inception",
+"year":"2010",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-04-03",
+"title":"The Social Network",
+"year":"2010",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-03-31",
+"title":"Portrait of a Lady on Fire",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-03-29",
+"title":"Hereditary",
+"year":"2018",
+"rating":4.5,
+"rewatch":true
+},
+{
+"date":"2020-03-28",
+"title":"The Platform",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-03-28",
+"title":"Snowpiercer",
+"year":"2013",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2020-03-22",
+"title":"The Laundromat",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-03-20",
+"title":"Mad Max: Fury Road",
+"year":"2015",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-03-15",
+"title":"Knives Out",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-03-14",
+"title":"Black Swan",
+"year":"2010",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-03-14",
+"title":"Parasite",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-01-24",
+"title":"The Talented Mr. Ripley",
+"year":"1999",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2020-01-22",
+"title":"Color Out of Space",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-01-17",
+"title":"The Blair Witch Project",
+"year":"1999",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2020-01-17",
+"title":"Green Room",
+"year":"2015",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2020-01-16",
+"title":"Marriage Story",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2020-01-10",
+"title":"Edge of Tomorrow",
+"year":"2014",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2019-12-30",
+"title":"High Flying Bird",
+"year":"2019",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2019-12-29",
+"title":"Ocean's Twelve",
+"year":"2004",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2019-12-25",
+"title":"Little Women",
+"year":"2019",
+"rating":5.0,
+"rewatch":false
+},
+{
+"date":"2019-12-21",
+"title":"The Cabin in the Woods",
+"year":"2011",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2019-12-21",
+"title":"Looper",
+"year":"2012",
+"rating":4.0,
+"rewatch":true
+},
+{
+"date":"2019-12-06",
+"title":"Get Out",
+"year":"2017",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2019-11-30",
+"title":"High Flying Bird",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-11-27",
+"title":"Ocean's Eleven",
+"year":"2001",
+"rating":5.0,
+"rewatch":true
+},
+{
+"date":"2019-11-10",
+"title":"John Wick: Chapter 3 – Parabellum",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2019-11-09",
+"title":"I Am Mother",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2019-11-09",
+"title":"The Autopsy of Jane Doe",
+"year":"2016",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2019-11-05",
+"title":"Parasite",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-11-04",
+"title":"Booksmart",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-11-04",
+"title":"The Art of Self-Defense",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-10-20",
+"title":"Happy Death Day 2U",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-10-18",
+"title":"Happy Death Day",
+"year":"2017",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2019-10-12",
+"title":"Shazam!",
+"year":"2019",
+"rating":4.0,
+"rewatch":false
+},
+{
+"date":"2019-09-15",
+"title":"Aquaman",
+"year":"2018",
+"rating":3.5,
+"rewatch":false
+},
+{
+"date":"2019-09-08",
+"title":"It Chapter Two",
+"year":"2019",
+"rating":3.5,
+"rewatch":true
+},
+{
+"date":"2019-09-07",
+"title":"It Chapter Two",
+"year":"2019",
+"rating":3.5,
+"rewatch":false
+}
+]
+}

@@ -1,0 +1,9 @@
+{
+  "sheet_id": "PASTE-YOUR-GOOGLE-SHEET-ID-HERE",
+  "letterboxd_user": "mickeypearson",
+  "min_rating": 3.5,
+  "region": "US",
+  "duluth_updated": "Aug 2026",
+  "max_tmdb_lookups_per_run": 2500,
+  "user_agent": "MickeysFavoriteStuff/1.0 (personal media diary site)"
+}

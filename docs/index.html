@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mickey's Favorite Stuff</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal, opinionated friend
+   IDEA a staff-picks shelf at a lakeside video store: hand-rated cards, with heat and weird stickers
+   PICTURE the catalog itself, under a Lake Superior band with the lift bridge and an ore boat
+   COLOUR lake blue #0d3b4f band, white shelf, ore-boat red #d8432b for Heat, violet #6b4bd6 for Weird
+   TYPE Archivo condensed 800 display + Public Sans text
+   LAYOUT title and tabs across the lake band; filters bar; card grid (1 col phone, 2 at 720, 3-4 wide) */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b151b);--ink:light-dark(#13212a,#e9eef1);--mute:light-dark(#5b6a73,#9eb0ba);--line:light-dark(#dfe5e8,#22323b);--card:light-dark(#ffffff,#111f27);--lake:light-dark(#0d3b4f,#0a2a39);--lake2:light-dark(#15566f,#103c50);--heat:#d8432b;--weird:light-dark(#6b4bd6,#9d86f0);--chip:light-dark(#eef3f5,#18303b);--mustard:#d9a23a;--teal:#2f7f7a;--orange:#d8632b;--olive:#7d8a3a;--blue:#2d5f8a;--plum:#8a4b6e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:80%;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.small{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--lake) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05' stroke-width='2'%3E%3Cpath d='M0 60a60 60 0 0 1 60-60'/%3E%3Cpath d='M0 60a40 40 0 0 1 40-40'/%3E%3Cpath d='M0 60a20 20 0 0 1 20-20'/%3E%3Cpath d='M60 120a60 60 0 0 1 60-60'/%3E%3Cpath d='M60 120a40 40 0 0 1 40-40'/%3E%3C/g%3E%3Cg fill='%23ffffff' fill-opacity='.035'%3E%3Ccircle cx='90' cy='30' r='12'/%3E%3Cpath d='M0 120a30 30 0 0 1 30-30v30z'/%3E%3Crect x='70' y='78' width='10' height='10' transform='rotate(45 75 83)'/%3E%3C/g%3E%3C/svg%3E") 0 0/120px 120px;color:#fff;position:relative}
+.top .wrap{padding-top:clamp(22px,3vw,40px);display:grid;gap:10px}
+.top h1{font-size:clamp(36px,6vw,56px);font-weight:900}
+.top p{margin:0;max-width:62ch;color:#cfe3ea}
+nav.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-top:22px}
+nav.tabs a{padding:10px 16px;border-radius:10px 10px 0 0;text-decoration:none;font-weight:700;color:#d7e8ee;background:var(--lake2);min-height:44px;display:flex;align-items:center}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+nav.tabs a:focus-visible{outline:3px solid #ffd2c9;outline-offset:2px}
+</style>
+<header class="top">
+  <div class="wrap">
+    <h1>Mickey's Favorite Stuff</h1>
+    <p>Movies, TV, music, podcasts and Duluth spots I'd tell a friend about, logged since 2019. Not ranked, unless it is.</p>
+    <p class="small" id="counts" style="color:#a9cbd6">Loading the shelf…</p>
+  </div>
+  <div class="wrap"><nav class="tabs" aria-label="Sections">
+    <a href="#picks">Picks</a><a href="#diary">Diary</a><a href="#lists">Year-end lists</a><a href="#duluth">Duluth</a>
+  </nav></div>
+</header>
+
+<style>
+.view{display:none;padding:18px 0 56px}.view.on{display:block}
+.bar{display:grid;gap:12px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-weight:700;font-size:14px;margin-right:4px;white-space:nowrap}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:8px 12px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.seg.h button[aria-pressed=true]{background:var(--heat);color:#fff}
+.seg.w button[aria-pressed=true]{background:var(--weird);color:#fff}
+.bar input[type=search],.bar select{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg)}
+.bar input[type=search]{flex:1 1 220px}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--weird);outline-offset:2px}
+.tol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.tol>div{display:grid;gap:6px}
+.note{margin:10px 2px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:16px}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.card.media{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start}
+.card.media>.body{display:flex;flex-direction:column;gap:8px;height:100%}
+.art{width:88px;aspect-ratio:2/3;border-radius:8px;display:flex;align-items:flex-end;padding:7px;color:#fff;font:800 12px/1.05 Archivo,sans-serif;font-stretch:80%;overflow:hidden;position:relative;overflow-wrap:break-word;hyphens:auto}
+.art.sq{aspect-ratio:1}
+.art::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0,rgba(255,255,255,.22) 0 34%,transparent 35%),radial-gradient(circle at 0 100%,rgba(0,0,0,.14) 0 40%,transparent 41%)}
+.art span{position:relative}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--card)}
+.len{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.tol{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.tol .lbl{white-space:normal}
+footer.site{border-top:1px solid var(--line);margin-top:24px;padding:22px 0 40px;font-size:13px;color:var(--mute)}
+footer.site a{color:inherit}
+.plat{font-size:14px;font-weight:600}
+.meta{font-size:13px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}
+.card h3{font-size:24px;font-weight:800}
+.stars{color:var(--ink);letter-spacing:1px;white-space:nowrap;font-size:17px}
+.pips{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
+.pip{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pip i{display:inline-flex;gap:3px}
+.pip i b{width:14px;height:8px;border-radius:4px;background:var(--line)}
+.pip.h i b.on{background:var(--heat)}.pip.w i b.on{background:var(--weird)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:13px;padding:3px 9px;border-radius:999px;background:var(--chip);white-space:nowrap}
+.tag.fav{background:color-mix(in srgb,var(--heat) 15%,var(--card));color:light-dark(#9b2b18,#ffb4a6)}
+.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;font-size:14px;font-weight:600}
+details.rev summary{cursor:pointer;font-size:14px;color:var(--mute)}
+details.rev p,.rev-short{margin:6px 0 0;font-size:15px;white-space:pre-line}
+.more{display:block;margin:20px auto 0;min-height:44px;padding:8px 22px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:700}
+.empty{padding:32px;text-align:center;border:1px dashed var(--line);border-radius:14px;margin-top:16px;color:var(--mute)}
+</style>
+<main class="wrap">
+<section class="view" id="v-picks" aria-label="Picks">
+  <div class="bar">
+    <div class="row">
+      <input type="search" id="q" placeholder="Search titles, genres, notes" aria-label="Search">
+      <div class="seg" id="type" role="group" aria-label="Type"></div>
+    </div>
+    <div class="row">
+      <span class="lbl">Show</span><div class="seg" id="status" role="group" aria-label="Status"></div>
+      <select id="genre" aria-label="Genre"></select>
+      <select id="stars" aria-label="Minimum stars"><option value="0">Any stars</option><option value="5">★★★★★ only</option><option value="4.5">4½★ and up</option><option value="4">4★ and up</option></select>
+      <select id="sort" aria-label="Sort"><option value="feat">Featured first</option><option value="rating">Highest rated</option><option value="recent">Recently watched</option><option value="new">Newest release</option><option value="old">Oldest release</option></select>
+    </div>
+    <div class="tol">
+      <div><span class="lbl">How much Heat can you take? <span class="small">Violence, sex, disturbing stuff</span></span><div class="seg h" id="heat" role="group" aria-label="Maximum heat"></div></div>
+      <div><span class="lbl">How Weird can it get? <span class="small">Niche, slow or acquired taste</span></span><div class="seg w" id="weird" role="group" aria-label="Maximum weird"></div></div>
+      <div><span class="lbl">How much time do you have? <span class="small">Quick: under 1h45 or a show under 6 hrs. Big: 2h30+ or a show over 20 hrs</span></span><div class="seg" id="time" role="group" aria-label="Time commitment"></div></div>
+    </div>
+  </div>
+  <p class="small note">Heat and Weird are my own ratings; a title not rated yet is hidden when you set a limit. Streaming info is for the US and updates daily.</p>
+  <p class="small" id="resultCount" aria-live="polite"></p>
+  <div class="grid" id="cards"></div>
+  <button class="more" id="moreCards" hidden>Show more</button>
+</section>
+
+<style>
+.month{margin-top:26px}
+.month h2{font-size:28px;font-weight:800;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.entry{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.day{font-family:Archivo,sans-serif;font-weight:900;font-size:30px;line-height:1;font-stretch:80%}
+.day small{display:block;font-size:13px;font-weight:600;color:var(--mute);font-family:"Public Sans",sans-serif}
+.entry h3{font-size:22px;font-weight:800;display:inline}
+.entry .yr{color:var(--mute);margin-left:6px}
+.entry .tags{margin-top:6px}
+</style>
+<section class="view" id="v-diary" aria-label="Diary">
+  <h2 style="font-size:clamp(30px,4vw,42px);margin-top:10px">What I've been watching</h2>
+  <p class="small">Every 3½★-and-up watch from Letterboxd, newest first, rewatches included.</p>
+  <div id="diaryList"></div>
+  <button class="more" id="moreDiary" hidden>Show older entries</button>
+</section>
+
+<style>
+.lt{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.lt button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-weight:600}
+.lt button[aria-pressed=true]{background:var(--lake);border-color:var(--lake);color:#fff}
+.lg{display:flex;gap:6px;flex-wrap:wrap;align-items:center;width:100%}.lg .lbl{width:4.5em}
+.pl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:10px;background:var(--lake);color:#fff;font-weight:700;text-decoration:none}
+.mcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
+.sh{font-size:24px;font-weight:800;margin:14px 0 6px}
+.al{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.al .art{width:48px;font-size:0;padding:0}
+.songs{margin:0;padding-left:1.6em}.songs li{padding:6px 0;border-bottom:1px solid var(--line)}
+.rank{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.rank .n{font-family:Archivo,sans-serif;font-weight:900;font-size:40px;font-stretch:75%;color:var(--heat);text-align:right;line-height:1}
+.rank h3{font-size:22px;font-weight:800}
+.rank .r{text-align:right}
+@media(max-width:600px){.rank{grid-template-columns:44px minmax(0,1fr)}.rank .n{font-size:30px}.rank .r{grid-column:2;text-align:left}}
+</style>
+<section class="view" id="v-lists" aria-label="Year-end lists">
+  <h2 style="font-size:clamp(30px,4vw,42px);margin-top:10px">Year-end lists</h2>
+  <p class="small">Movie lists follow release year, the way the critics' lists do; a late discovery or a rewatch shows up in the Diary instead. TV and music lists are what I loved that year.</p>
+  <div class="lt" id="listTabs" role="group" aria-label="Choose a list"></div>
+  <p id="listDesc" style="max-width:70ch;white-space:pre-line"></p>
+  <div id="listRows"></div>
+</section>
+
+<style>
+.shore{position:relative;margin:14px 0 6px;border-radius:14px;background:var(--lake);padding:18px 16px 14px;color:#fff;overflow:hidden}
+.shore svg{position:absolute;inset:auto 0 0 0;width:100%;height:46px}
+.stops{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px}
+.stops button{min-height:56px;border-radius:10px;border:1px solid #2f6e86;background:#0f4a61;color:#fff;cursor:pointer;text-align:left;padding:8px 12px;font-weight:700}
+.stops button span{display:block;font-weight:400;font-size:13px;color:#bcd8e2}
+.stops button[aria-pressed=true]{background:#fff;color:var(--lake)}.stops button[aria-pressed=true] span{color:#3b6273}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:12px}
+.hood{margin-top:28px}.hood h2{font-size:30px;font-weight:800}.hood>p{margin:6px 0 0;max-width:70ch;color:var(--mute)}
+.card .cat{font-size:13px;font-weight:700;color:var(--heat)}
+.card .pn{margin:0;font-size:15px}
+</style>
+<section class="view" id="v-duluth" aria-label="Duluth">
+  <h2 style="font-size:clamp(30px,4vw,42px);margin-top:10px">Duluth, west to east</h2>
+  <p class="small" id="dulUpdated"></p>
+  <div class="shore">
+    <div class="stops" id="stops" role="group" aria-label="Neighborhood"></div>
+    <svg viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 q60-8 120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 t120 0 V46 H0z" fill="#15566f" opacity=".7"/></svg>
+  </div>
+  <div class="row" style="margin-top:10px"><div class="seg" id="dcat" role="group" aria-label="Category"></div></div>
+  <div id="dulList"></div>
+</section>
+</main>
+<footer class="site"><div class="wrap">
+  <p id="built"></p>
+  <p>Movie and TV posters, runtimes, episode counts and streaming services come from <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability is provided to TMDB by <a href="https://www.justwatch.com/" target="_blank" rel="noopener">JustWatch</a>. Album art from <a href="https://coverartarchive.org/" target="_blank" rel="noopener">Cover Art Archive</a> and Apple. Film diary and ratings from <a href="https://letterboxd.com/mickeypearson/" target="_blank" rel="noopener">my Letterboxd</a>.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:null;
+const linkify=t=>esc(t).replace(/\[([^\]]+?)\]\((https?:\/\/[^)\s]+)\)/g,(m,a,u)=>`<a href="${u}" target="_blank" rel="noopener">${a}</a>`);
+const stars=r=>r==null?'':'★'.repeat(Math.floor(r))+(r%1?'½':'');
+const LV=['Mild','Medium','Spicy'];
+const pip=(cls,name,v)=>`<span class="pip ${cls}">${name} <i>${[1,2,3].map(n=>`<b class="${v&&n<=v?'on':''}"></b>`).join('')}</i>${v?LV[v-1]:'Not rated yet'}</span>`;
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const parseD=d=>{const [y,m,dd]=d.split('-').map(Number);return {y,m,d:dd}};
+const st={type:'All',status:'rec',heat:0,weird:0,time:0,genre:'',stars:0,sort:'feat',q:'',shown:48,diary:60,list:null,hood:'',dcat:'All'};
+try{const s=JSON.parse(localStorage.getItem('mfs-filters')||'{}');for(const k of ['heat','weird','type','sort'])if(k in s)st[k]=s[k]}catch(e){}
+const save=()=>{try{localStorage.setItem('mfs-filters',JSON.stringify({heat:st.heat,weird:st.weird,type:st.type,sort:st.sort}))}catch(e){}};
+document.addEventListener('error',e=>{const t=e.target;if(t.tagName!=='IMG'||!t.closest('.art'))return;if(t.dataset.alt){t.src=t.dataset.alt;t.dataset.alt=''}else t.remove()},true);
+let D=null,byId={};
+
+const segs=(el,opts,key,cb)=>{el.innerHTML=opts.map(([v,l])=>`<button data-v="${esc(v)}" aria-pressed="${String(st[key])===String(v)}">${esc(l)}</button>`).join('');
+  el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=isNaN(+b.dataset.v)||b.dataset.v===''?b.dataset.v:+b.dataset.v;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb()}};
+
+const ART=['--mustard','--teal','--orange','--olive','--blue','--plum'];
+const art=i=>{let h=0;for(const c of i.title)h=(h*31+c.charCodeAt(0))|0;const col=`var(${ART[Math.abs(h)%ART.length]})`;
+  const im=i.img&&safeUrl(i.img)?`<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer"${i.img2&&safeUrl(i.img2)?` data-alt="${esc(i.img2)}"`:''}>`:'';
+  return `<div class="art${i.type==='Album'||i.type==='Podcast'?' sq':''}" style="background:${col}" aria-hidden="true"><span>${esc(i.title.length>40?i.title.slice(0,38)+'…':i.title)}</span>${im}</div>`};
+const dur=m=>m>=60?`${Math.floor(m/60)}h${m%60?' '+(m%60)+'m':''}`:`${m}m`;
+const length=i=>i.type==='Movie'&&i.runtime?dur(i.runtime):i.type==='TV'&&i.episodes?`${i.episodes} episode${i.episodes>1?'s':''}${i.epRuntime?` · ~${i.epRuntime} min each`:''}${i.totalMins?` · about ${i.totalMins>=90?Math.round(i.totalMins/60)+' hrs':i.totalMins+' min'}`:''}`:'';
+const mins=i=>i.type==='Movie'?i.runtime:i.type==='TV'?i.totalMins:null;
+const fits=(i,t)=>{const m=mins(i);if(!m)return false;const tv=i.type==='TV';return t===1?m<=(tv?360:105):t===2?m>(tv?360:105)&&m<=(tv?1200:150):m>(tv?1200:150)};
+function card(i){
+  const sub=i.type==='Podcast'?esc(i.artist||''):i.type==='TV'&&i.alsoWatching&&st.status==='watching'?esc(`Watching season ${i.alsoWatching} now · liked ${(i.season||'').toLowerCase()}`):i.type==='TV'?esc(i.status==='want'?(i.wantSeason?(/^\d/.test(i.wantSeason)?`Want to watch season${i.wantSeason.includes('&')?'s':''} ${i.wantSeason}`:`Want to watch (${i.wantSeason.toLowerCase()})`):'Want to watch'):i.status==='watching'?`Catching up${i.catchSeason?' on season '+i.catchSeason:''}`:(i.season||'')):i.type==='Album'?esc(i.artist):'';
+  const ranks=(i.lists||[]).map(l=>{const L=D.lists.find(x=>x.label===l);const p=L&&(L.kind==='film'||L.kind==='pod')&&L.items.find(x=>(x.k?'f|'+x.k:x.id)===i.id&&x.pos);return `<span class="tag fav">${esc(l)}${p?' #'+p.pos:''}</span>`}).join('');
+  const links=[];
+  if(i.link&&safeUrl(i.link))links.push(`<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.linkLabel||'Link')}</a>`);
+  if(i.streams)links.push(`<a href="https://www.justwatch.com/us/search?q=${encodeURIComponent(i.title)}" target="_blank" rel="noopener">Where to watch</a>`);
+  if(i.pod){links.push(`<a href="${esc(safeUrl(i.podUrl)||'https://podcasts.apple.com/us/search?term='+encodeURIComponent(i.pod))}" target="_blank" rel="noopener">Apple Podcasts</a>`)}
+  if(i.listen){links.push(`<a href="https://music.apple.com/us/search?term=${encodeURIComponent(i.listen)}" target="_blank" rel="noopener">Apple Music</a>`);links.push(`<a href="https://open.spotify.com/search/${encodeURIComponent(i.listen)}" target="_blank" rel="noopener">Spotify</a>`)}
+  const n=i.note||'';
+  const rev=n?(n.length>180?`<details class="rev"><summary>My take</summary><p>${esc(n)}</p></details>`:`<p class="rev-short">“${esc(n)}”</p>`):'';
+  const pips=(i.type==='Album'||i.type==='Podcast')?'':`<div class="pips">${pip('h','Heat',i.heat)}${pip('w','Weird',i.weird)}</div>`;
+  return `<article class="card media">${art(i)}<div class="body"><div class="meta"><span>${esc(i.type)}</span><span>${esc(i.year)}</span>${i.genre?`<span>${esc(i.genre)}</span>`:''}</div>
+  <h3>${esc(i.title)}</h3>${sub?`<div class="meta" style="font-size:14px;color:var(--ink)">${sub}</div>`:''}${i.rating?`<span class="stars" aria-label="${i.rating} stars">${stars(i.rating)}</span>`:''}
+  ${length(i)?`<span class="len">${esc(length(i))}</span>`:''}${i.providers&&i.providers.length?`<span class="plat">Streaming on ${esc(i.providers.join(', '))}</span>`:i.platform?`<span class="plat">Watched on ${esc(i.platform)}</span>`:''}${pips}
+  ${ranks||i.rewatch?`<div class="tags">${ranks}${i.rewatch?'<span class="tag">Rewatched</span>':''}</div>`:''}${rev}<div class="links">${links.join('')}</div></div></article>`;
+}
+
+function picks(){
+  const q=st.q.trim().toLowerCase();
+  let L=D.items.filter(i=>(st.type==='All'||i.type===st.type)&&(i.status===st.status||(st.status==='watching'&&i.alsoWatching))
+    &&(!st.heat||(i.heat&&i.heat<=st.heat))&&(!st.weird||(i.weird&&i.weird<=st.weird))&&(!st.time||fits(i,st.time))
+    &&(!st.genre||(i.genre||'').split(', ').includes(st.genre))&&(!st.stars||(i.rating||0)>=st.stars)
+    &&(!q||[i.title,i.genre,i.note,i.artist].join(' ').toLowerCase().includes(q)));
+  const f=i=>(i.lists||[]).length?1:0, s={feat:(a,b)=>f(b)-f(a)||(b.rating||0)-(a.rating||0)||b.year-a.year,rating:(a,b)=>(b.rating||0)-(a.rating||0)||b.year-a.year,
+    recent:(a,b)=>(b.watched||'').localeCompare(a.watched||''),new:(a,b)=>b.year-a.year||(b.rating||0)-(a.rating||0),old:(a,b)=>a.year-b.year}[st.sort];
+  L.sort(s);
+  $('#resultCount').textContent=`${L.length} ${L.length===1?'pick':'picks'}`;
+  $('#cards').innerHTML=L.length?L.slice(0,st.shown).map(card).join(''):'';
+  if(!L.length)$('#cards').innerHTML=`<div class="empty" style="grid-column:1/-1">${st.status!=='rec'&&!st.heat&&!st.weird&&!st.q&&!st.genre?'Nothing on this shelf for that type yet.':'Nothing matches. Loosen the Heat or Weird limit, or clear the search.'}</div>`;
+  $('#moreCards').hidden=L.length<=st.shown;save();
+}
+
+function diary(){
+  let html='',cur='';
+  for(const e of D.feed.slice(0,st.diary)){const i=byId[e.id];if(!i)continue;const d=parseD(e.date),k=d.y+'-'+d.m;
+    if(k!==cur){html+=(cur?'</div>':'')+`<div class="month"><h2>${MON[d.m-1]} ${d.y}</h2>`;cur=k}
+    const dow=new Date(d.y,d.m-1,d.d).toLocaleDateString('en-US',{weekday:'short'});
+    html+=`<div class="entry"><div class="day">${d.d}<small>${dow}</small></div><div><h3>${esc(i.title)}</h3><span class="yr">${esc(i.year)}</span> <span class="stars">${stars(e.rating)}</span>
+    <div class="tags">${e.rewatch?'<span class="tag">Rewatch</span>':'<span class="tag">First watch</span>'}${(i.lists||[]).map(l=>`<span class="tag fav">${esc(l)}</span>`).join('')}${i.heat?`<span class="tag">Heat: ${LV[i.heat-1]}</span>`:''}${i.weird?`<span class="tag">Weird: ${LV[i.weird-1]}</span>`:''}</div></div></div>`}
+  $('#diaryList').innerHTML=html+(cur?'</div>':'');$('#moreDiary').hidden=st.diary>=D.feed.length;
+}
+
+function lists(){
+  const tabs=$('#listTabs');if(!st.list)st.list=D.lists[0].id;
+  const G=[['film','Movies'],['tv','TV'],['music','Music'],['pod','Podcasts']];
+  tabs.innerHTML=G.map(([k,n])=>`<div class="lg"><span class="lbl">${n}</span>${D.lists.filter(l=>l.kind===k).map(l=>`<button data-v="${esc(l.id)}" aria-pressed="${l.id===st.list}">${esc(l.label.replace(/ (faves|TV|music|podcasts)$/,''))}</button>`).join('')}</div>`).join('');
+  const L=D.lists.find(l=>l.id===st.list);$('#listDesc').textContent=L.desc;
+  if(L.kind==='film'){
+    $('#listRows').innerHTML=L.items.map(x=>{const i=byId['f|'+x.k]||{};return `<div class="rank"><div class="n">${x.pos}</div><div><h3>${esc(i.title)}</h3><div class="meta"><span>${esc(i.year)}</span>${i.genre?`<span>${esc(i.genre)}</span>`:''}</div><div class="pips" style="margin-top:4px">${pip('h','Heat',i.heat)}${pip('w','Weird',i.weird)}</div></div><div class="r"><span class="stars">${stars(i.rating)}</span>${i.link?`<div class="small"><a href="${esc(safeUrl(i.link)||'#')}" target="_blank" rel="noopener">Letterboxd</a></div>`:''}</div></div>`}).join('');
+  }else if(L.kind==='pod'){
+    $('#listRows').innerHTML=L.items.map(x=>{const i=byId[x.id]||{};return `<div class="rank"><div class="n">${x.pos??'·'}</div><div><h3>${esc(i.title)}</h3><div class="meta">${i.artist?`<span>${esc(i.artist)}</span>`:''}${i.genre?`<span>${esc(i.genre)}</span>`:''}</div></div><div class="r small">${x.hours?`<div class="stars">${esc(x.hours)} hrs</div>`:''}<a href="https://podcasts.apple.com/us/search?term=${encodeURIComponent(i.title||'')}" target="_blank" rel="noopener">Apple Podcasts</a></div></div>`}).join('');
+  }else if(L.kind==='tv'){
+    $('#listRows').innerHTML=`<div class="grid">${L.items.map(x=>byId[x.id]).filter(Boolean).map(card).join('')}</div>`;
+  }else{
+    const al=L.items.map(x=>byId[x.id]).filter(Boolean);
+    const btn=(u,t)=>safeUrl(u)?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+    const albums=`<div><h3 class="sh">${al.length} favorite albums</h3>${al.map(i=>`<div class="al">${art(i)}<div><strong>${esc(i.title)}</strong><div class="small">${esc(i.artist)}${i.genre?' · '+esc(i.genre):''}</div></div></div>`).join('')}</div>`;
+    const songs=L.songs&&L.songs.length?`<div><h3 class="sh">${L.songs.length} highlight songs</h3><ol class="songs">${L.songs.map(([t,a])=>`<li><strong>${esc(t)}</strong> <span class="small">${esc(a)}</span></li>`).join('')}</ol></div>`:'';
+    $('#listRows').innerHTML=`<div class="pl">${btn(L.faves,'Albums playlist on Apple Music')}${btn(L.apple,'Highlights on Apple Music')}${btn(L.spotify,'Highlights on Spotify')}</div><div class="mcols">${albums}${songs}</div>`;
+  }
+}
+
+function duluth(){
+  const P=D.duluth,cats=['All',...new Set(P.places.map(p=>p.cat))];
+  $('#stops').innerHTML=[['','Everywhere',P.places.length],...P.hoods.map(h=>[h,h.replace(' Craft District',''),P.places.filter(p=>p.hoods.includes(h)).length])]
+    .map(([v,l,n])=>`<button data-v="${esc(v)}" aria-pressed="${st.hood===v}">${esc(l)}<span>${n} spots</span></button>`).join('');
+  segs($('#dcat'),cats.map(c=>[c,c]),'dcat',duluth);
+  const show=P.hoods.filter(h=>!st.hood||h===st.hood).map(h=>{const ps=P.places.filter(p=>p.hoods.includes(h)&&(st.dcat==='All'||p.cat===st.dcat));if(!ps.length)return '';
+    return `<section class="hood"><h2>${esc(h)}</h2>${P.intros[h]?`<p>${esc(P.intros[h])}</p>`:''}<div class="dg">${ps.map(p=>{const other=p.hoods.filter(x=>x!==h);
+      return `<article class="card"><span class="cat">${esc(p.cat)}</span><h3>${safeUrl(p.url)?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>`:esc(p.name)}${p.sub?` <span class="small">(${esc(p.sub)})</span>`:''}</h3>
+      <p class="pn">${linkify(p.note)}</p><div class="tags">${p.tried?'':'<span class="tag fav">Haven’t tried yet</span>'}${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${other.length?`<span class="tag">Also in ${esc(other.join(', '))}</span>`:''}</div></article>`}).join('')}</div></section>`}).join('');
+  $('#dulList').innerHTML=show||'<div class="empty">No spots in that category here yet.</div>';
+}
+
+function route(){const v=(location.hash||'#picks').slice(1);const ok=['picks','diary','lists','duluth'].includes(v)?v:'picks';
+  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+ok));
+  document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.hash==='#'+ok)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(!D)return;({picks,diary,lists,duluth})[ok]()}
+
+function fillGenres(){const gs=[...new Set(D.items.filter(i=>st.type==='All'||i.type===st.type).flatMap(i=>(i.genre||'').split(', ').filter(Boolean)))].sort();
+  if(st.genre&&!gs.includes(st.genre))st.genre='';
+  $('#genre').innerHTML='<option value="">All genres</option>'+gs.map(g=>`<option${g===st.genre?' selected':''}>${esc(g)}</option>`).join('')}
+function boot(d){D=d;D.items.forEach(i=>byId[i.id]=i);
+  const n=t=>D.items.filter(i=>i.type===t).length;
+  $('#counts').textContent=`${n('Movie')} films · ${n('TV')} shows · ${n('Album')} albums · ${n('Podcast')} podcasts · ${D.duluth.places.length} Duluth spots`;
+  segs($('#type'),[['All','All'],['Movie','Movies'],['TV','TV'],['Album','Music'],['Podcast','Podcasts']],'type',()=>{st.shown=48;fillGenres();picks()});
+  segs($('#status'),[['rec','Recommended'],['watching','Watching now'],['want','Want to watch']],'status',()=>{st.shown=48;picks()});
+  segs($('#heat'),[[0,'Any'],[1,'Mild'],[2,'Up to medium'],[3,'Spicy is fine']],'heat',()=>{st.shown=48;picks()});
+  segs($('#weird'),[[0,'Any'],[1,'Mild'],[2,'Up to medium'],[3,'Spicy is fine']],'weird',()=>{st.shown=48;picks()});
+  segs($('#time'),[[0,'Any'],[1,'Quick'],[2,'Medium'],[3,'Big commitment']],'time',()=>{st.shown=48;picks()});
+  fillGenres();
+  $('#sort').value=st.sort;
+  $('#genre').onchange=e=>{st.genre=e.target.value;st.shown=48;picks()};
+  $('#stars').onchange=e=>{st.stars=+e.target.value;st.shown=48;picks()};
+  $('#sort').onchange=e=>{st.sort=e.target.value;picks()};
+  let t;$('#q').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{st.q=e.target.value;st.shown=48;picks()},150)};
+  $('#moreCards').onclick=()=>{st.shown+=48;picks()};
+  $('#moreDiary').onclick=()=>{st.diary+=60;diary()};
+  $('#listTabs').onclick=e=>{const b=e.target.closest('button');if(b){st.list=b.dataset.v;lists()}};
+  $('#stops').onclick=e=>{const b=e.target.closest('button');if(b){st.hood=b.dataset.v;duluth()}};
+  if(D.built)$('#built').textContent=`Last updated ${D.built}.`;
+  $('#dulUpdated').textContent=`My running list for visiting friends, last updated ${D.duluth.updated}.`;
+  route();
+}
+addEventListener('hashchange',route);route();
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(boot)
+  .catch(()=>{$('#counts').textContent='The catalog could not load. Try reloading the page.'});
+}
+</script>
+</body>
+</html>
