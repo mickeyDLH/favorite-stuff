@@ -13,7 +13,7 @@
 "MGM+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/466272-once-upon-a-time-in-hollywood/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|midsommar|2019":{
 "id":530385,
@@ -27,7 +27,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/530385-midsommar/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|it|2017":{
 "id":346364,
@@ -41,7 +41,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/346364-it/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the favourite|2018":{
 "id":375262,
@@ -53,7 +53,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/375262-the-favourite/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|avengers: endgame|2019":{
 "id":299534,
@@ -69,7 +69,7 @@
 "FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/299534-avengers-endgame/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|guardians of the galaxy vol. 2|2017":{
 "id":283995,
@@ -83,7 +83,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/283995-guardians-of-the-galaxy-vol-2/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|thor: ragnarok|2017":{
 "id":284053,
@@ -97,7 +97,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/284053-thor-ragnarok/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spider-man: homecoming|2017":{
 "id":315635,
@@ -113,7 +113,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/315635-spider-man-homecoming/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|guardians of the galaxy|2014":{
 "id":118340,
@@ -127,11 +127,11 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/118340-guardians-of-the-galaxy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ant-man and the wasp|2018":{
 "id":363088,
-"poster":"/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+"poster":"/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
 "runtime":119,
 "genres":[
 "Action",
@@ -141,7 +141,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/363088-ant-man-and-the-wasp/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|avengers: infinity war|2018":{
 "id":299536,
@@ -157,7 +157,7 @@
 "FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/299536-avengers-infinity-war/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|captain marvel|2019":{
 "id":299537,
@@ -171,7 +171,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/299537-captain-marvel/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spider-man: far from home|2019":{
 "id":429617,
@@ -187,7 +187,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/429617-spider-man-far-from-home/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|get out|2017":{
 "id":419430,
@@ -201,7 +201,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/419430-get-out/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|la la land|2016":{
 "id":313369,
@@ -213,7 +213,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/313369-la-la-land/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|pulp fiction|1994":{
 "id":680,
@@ -229,7 +229,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/680-pulp-fiction/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the dark knight|2008":{
 "id":155,
@@ -245,7 +245,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/155-the-dark-knight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spider-man: into the spider-verse|2018":{
 "id":324857,
@@ -259,7 +259,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/324857-spider-man-into-the-spider-verse/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|inception|2010":{
 "id":27205,
@@ -273,7 +273,7 @@
 "VIX "
 ],
 "watch_link":"https://www.themoviedb.org/movie/27205-inception/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a quiet place|2018":{
 "id":447332,
@@ -284,12 +284,12 @@
 "Drama"
 ],
 "providers":[
-"Disney+",
 "fuboTV",
-"MGM+ Amazon Channel"
+"MGM+ Amazon Channel",
+"Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/447332-a-quiet-place/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blade runner 2049|2017":{
 "id":335984,
@@ -304,7 +304,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|coco|2017":{
 "id":354912,
@@ -318,7 +318,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/354912-coco/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a simple favor|2018":{
 "id":484247,
@@ -334,7 +334,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/484247-a-simple-favor/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the killing of a sacred deer|2017":{
 "id":399057,
@@ -350,7 +350,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/399057-the-killing-of-a-sacred-deer/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ratatouille|2007":{
 "id":2062,
@@ -364,7 +364,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/2062-ratatouille/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|glass|2019":{
 "id":450465,
@@ -376,7 +376,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/450465-glass/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mission: impossible – fallout|2018":{
 "id":353081,
@@ -387,12 +387,12 @@
 "Adventure"
 ],
 "providers":[
-"Disney+",
 "Paramount Plus Premium",
-"Paramount Plus Essential"
+"Paramount Plus Essential",
+"Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/353081-mission-impossible-fallout/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|first reformed|2017":{
 "id":458737,
@@ -407,7 +407,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/458737-first-reformed/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|l.a. confidential|1997":{
 "id":2118,
@@ -423,7 +423,7 @@
 "Plex"
 ],
 "watch_link":"https://www.themoviedb.org/movie/2118-l-a-confidential/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|toy story 4|2019":{
 "id":301528,
@@ -437,7 +437,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/301528-toy-story-4/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blackkklansman|2018":{
 "id":487558,
@@ -452,7 +452,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/487558-blackkklansman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|star wars: the last jedi|2017":{
 "id":181808,
@@ -466,7 +466,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/181808-star-wars-the-last-jedi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mother!|2017":{
 "id":381283,
@@ -477,12 +477,12 @@
 "Mystery"
 ],
 "providers":[
-"Disney+",
 "fuboTV",
-"MGM+ Amazon Channel"
+"MGM+ Amazon Channel",
+"Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/381283-mother/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|frances ha|2012":{
 "id":121986,
@@ -498,7 +498,7 @@
 "AMC+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/121986-frances-ha/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the big sick|2017":{
 "id":416477,
@@ -513,7 +513,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/416477-the-big-sick/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the matrix reloaded|2003":{
 "id":604,
@@ -527,7 +527,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/604-the-matrix-reloaded/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|phantom thread|2017":{
 "id":400617,
@@ -541,7 +541,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/400617-phantom-thread/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|zodiac|2007":{
 "id":1949,
@@ -557,7 +557,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1949-zodiac/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|eighth grade|2018":{
 "id":489925,
@@ -573,7 +573,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/489925-eighth-grade/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|incredibles 2|2018":{
 "id":260513,
@@ -587,7 +587,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/260513-incredibles-2/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|widows|2018":{
 "id":401469,
@@ -599,7 +599,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/401469-widows/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|lady bird|2017":{
 "id":391713,
@@ -615,7 +615,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/391713-lady-bird/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|logan lucky|2017":{
 "id":399170,
@@ -630,7 +630,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/399170-logan-lucky/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dunkirk|2017":{
 "id":374720,
@@ -646,7 +646,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/374720-dunkirk/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a star is born|2018":{
 "id":332562,
@@ -661,7 +661,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/332562-a-star-is-born/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|you were never really here|2017":{
 "id":398181,
@@ -677,7 +677,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/398181-you-were-never-really-here/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|romeo + juliet|1996":{
 "id":454,
@@ -691,7 +691,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/454-romeo-juliet/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|erin brockovich|2000":{
 "id":462,
@@ -704,7 +704,7 @@
 "YouTube Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/462-erin-brockovich/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the matrix revolutions|2003":{
 "id":605,
@@ -718,7 +718,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/605-the-matrix-revolutions/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|interstellar|2014":{
 "id":157336,
@@ -734,7 +734,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/157336-interstellar/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the virgin suicides|1999":{
 "id":1443,
@@ -750,7 +750,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1443-the-virgin-suicides/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|john wick|2014":{
 "id":245891,
@@ -761,12 +761,12 @@
 "Thriller"
 ],
 "providers":[
+"fuboTV",
 "Peacock",
-"YouTube TV",
-"Lionsgate+ Amazon Channel"
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/245891-john-wick/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rushmore|1998":{
 "id":11545,
@@ -780,7 +780,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/11545-rushmore/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the shape of water|2017":{
 "id":399055,
@@ -791,12 +791,12 @@
 "Fantasy"
 ],
 "providers":[
-"Disney+",
 "HBO Max Amazon Channel",
-"Cinemax Amazon Channel"
+"Cinemax Amazon Channel",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/399055-the-shape-of-water/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|punch-drunk love|2002":{
 "id":8051,
@@ -812,7 +812,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/8051-punch-drunk-love/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|inglourious basterds|2009":{
 "id":16869,
@@ -827,7 +827,7 @@
 "Howdy Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/16869-inglourious-basterds/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|kill bill: vol. 1|2003":{
 "id":24,
@@ -838,12 +838,11 @@
 "Crime"
 ],
 "providers":[
-"Disney+",
 "YouTube TV",
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/24-kill-bill-vol-1/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|fight club|1999":{
 "id":550,
@@ -857,7 +856,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/550-fight-club/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|us|2019":{
 "id":458723,
@@ -873,7 +872,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/458723-us/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|django unchained|2012":{
 "id":68718,
@@ -889,7 +888,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/68718-django-unchained/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|taxi driver|1976":{
 "id":103,
@@ -903,7 +902,7 @@
 "Sony Pictures Core Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/103-taxi-driver/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|her|2013":{
 "id":152601,
@@ -915,7 +914,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/152601-her/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the shining|1980":{
 "id":694,
@@ -930,7 +929,7 @@
 "Shudder"
 ],
 "watch_link":"https://www.themoviedb.org/movie/694-the-shining/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the wolf of wall street|2013":{
 "id":106646,
@@ -946,7 +945,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/106646-the-wolf-of-wall-street/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hereditary|2018":{
 "id":493922,
@@ -960,7 +959,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/493922-hereditary/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|whiplash|2014":{
 "id":244786,
@@ -974,7 +973,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/244786-whiplash/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the grand budapest hotel|2014":{
 "id":120467,
@@ -988,7 +987,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|gone girl|2014":{
 "id":210577,
@@ -1004,7 +1003,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/210577-gone-girl/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|arrival|2016":{
 "id":329865,
@@ -1020,7 +1019,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/329865-arrival/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|se7en|1995":{
 "id":807,
@@ -1036,7 +1035,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/807-se7en/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mad max: fury road|2015":{
 "id":76341,
@@ -1051,7 +1050,7 @@
 "VIX "
 ],
 "watch_link":"https://www.themoviedb.org/movie/76341-mad-max-fury-road/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|moonlight|2016":{
 "id":376867,
@@ -1065,7 +1064,7 @@
 "YouTube Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/376867-moonlight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the social network|2010":{
 "id":37799,
@@ -1080,7 +1079,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/37799-the-social-network/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the godfather|1972":{
 "id":238,
@@ -1096,7 +1095,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/238-the-godfather/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|eternal sunshine of the spotless mind|2004":{
 "id":38,
@@ -1108,7 +1107,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/38-eternal-sunshine-of-the-spotless-mind/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|star wars|1977":{
 "id":11,
@@ -1122,7 +1121,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/11-star-wars/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|american psycho|2000":{
 "id":1359,
@@ -1138,7 +1137,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1359-american-psycho/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|kill bill: vol. 2|2004":{
 "id":393,
@@ -1149,12 +1148,11 @@
 "Crime"
 ],
 "providers":[
-"Disney+",
 "YouTube TV",
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/393-kill-bill-vol-2/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|2001: a space odyssey|1968":{
 "id":62,
@@ -1169,7 +1167,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/62-2001-a-space-odyssey/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lord of the rings: the fellowship of the ring|2001":{
 "id":120,
@@ -1180,12 +1178,12 @@
 "Fantasy"
 ],
 "providers":[
-"fuboTV",
 "HBO Max Amazon Channel",
-"YouTube TV"
+"YouTube TV",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the shawshank redemption|1994":{
 "id":278,
@@ -1200,7 +1198,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/278-the-shawshank-redemption/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|star wars: the force awakens|2015":{
 "id":140607,
@@ -1216,7 +1214,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/140607-star-wars-the-force-awakens/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a clockwork orange|1971":{
 "id":185,
@@ -1231,7 +1229,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/185-a-clockwork-orange/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the empire strikes back|1980":{
 "id":1891,
@@ -1246,7 +1244,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1891-the-empire-strikes-back/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blade runner|1982":{
 "id":78,
@@ -1258,23 +1256,23 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/78-blade-runner/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shutter island|2010":{
 "id":11324,
 "poster":"/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
 "runtime":138,
 "genres":[
-"Drama",
-"Thriller"
+"Thriller",
+"Mystery"
 ],
 "providers":[
 "Apple TV",
-"Paramount Plus Premium",
-"Paramount Plus Essential"
+"Paramount Plus Essential",
+"Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/11324-shutter-island/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|drive|2011":{
 "id":64690,
@@ -1289,7 +1287,7 @@
 "Xumo Play"
 ],
 "watch_link":"https://www.themoviedb.org/movie/64690-drive/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|alien|1979":{
 "id":348,
@@ -1300,12 +1298,11 @@
 "Sci-fi"
 ],
 "providers":[
-"Disney+",
 "Peacock",
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/348-alien/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|black swan|2010":{
 "id":44214,
@@ -1315,12 +1312,9 @@
 "Drama",
 "Thriller"
 ],
-"providers":[
-"Disney+",
-"Plex"
-],
+"providers":[],
 "watch_link":"https://www.themoviedb.org/movie/44214-black-swan/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|back to the future|1985":{
 "id":105,
@@ -1332,7 +1326,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/105-back-to-the-future/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|scott pilgrim vs. the world|2010":{
 "id":22538,
@@ -1346,7 +1340,7 @@
 "YouTube Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/22538-scott-pilgrim-vs-the-world/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lord of the rings: the two towers|2002":{
 "id":121,
@@ -1357,12 +1351,12 @@
 "Fantasy"
 ],
 "providers":[
-"fuboTV",
 "HBO Max Amazon Channel",
-"YouTube TV"
+"YouTube TV",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/121-the-lord-of-the-rings-the-two-towers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mulholland drive|2001":{
 "id":1018,
@@ -1374,7 +1368,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1018-mulholland-drive/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the thing|1982":{
 "id":1091,
@@ -1386,7 +1380,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1091-the-thing/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|return of the jedi|1983":{
 "id":1892,
@@ -1400,7 +1394,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1892-return-of-the-jedi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|fargo|1996":{
 "id":275,
@@ -1416,7 +1410,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/275-fargo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the prestige|2006":{
 "id":1124,
@@ -1428,11 +1422,10 @@
 ],
 "providers":[
 "Netflix",
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1124-the-prestige/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|pan's labyrinth|2006":{
 "id":1417,
@@ -1442,9 +1435,11 @@
 "Fantasy",
 "Drama"
 ],
-"providers":[],
+"providers":[
+"Hoopla"
+],
 "watch_link":"https://www.themoviedb.org/movie/1417-el-laberinto-del-fauno/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|good will hunting|1997":{
 "id":489,
@@ -1459,7 +1454,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/489-good-will-hunting/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rogue one: a star wars story|2016":{
 "id":330459,
@@ -1474,7 +1469,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/330459-rogue-one-a-star-wars-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the martian|2015":{
 "id":286217,
@@ -1485,12 +1480,12 @@
 "Drama"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"YouTube TV"
+"YouTube TV",
+"Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/286217-the-martian/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|raiders of the lost ark|1981":{
 "id":85,
@@ -1502,11 +1497,11 @@
 ],
 "providers":[
 "Prime Video",
-"Disney+",
-"fuboTV"
+"fuboTV",
+"Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/85-raiders-of-the-lost-ark/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|finding nemo|2003":{
 "id":12,
@@ -1520,7 +1515,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/12-finding-nemo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|wonder woman|2017":{
 "id":297762,
@@ -1536,7 +1531,7 @@
 "TNT"
 ],
 "watch_link":"https://www.themoviedb.org/movie/297762-wonder-woman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|toy story 3|2010":{
 "id":10193,
@@ -1550,7 +1545,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/10193-toy-story-3/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|amélie|2001":{
 "id":194,
@@ -1562,7 +1557,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/194-le-fabuleux-destin-d-amelie-poulain/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|suspiria|2018":{
 "id":11906,
@@ -1578,7 +1573,7 @@
 "Screambox Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/11906-suspiria/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|terminator 2: judgment day|1991":{
 "id":280,
@@ -1594,7 +1589,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/280-terminator-2-judgment-day/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shaun of the dead|2004":{
 "id":747,
@@ -1608,7 +1603,7 @@
 "Starz Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/747-shaun-of-the-dead/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|enemy|2013":{
 "id":181886,
@@ -1624,7 +1619,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/181886-enemy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|there will be blood|2007":{
 "id":7345,
@@ -1639,7 +1634,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/7345-there-will-be-blood/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spider-man|2002":{
 "id":557,
@@ -1655,7 +1650,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/557-spider-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|saving private ryan|1998":{
 "id":857,
@@ -1671,7 +1666,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/857-saving-private-ryan/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|toy story 2|1999":{
 "id":863,
@@ -1686,7 +1681,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/863-toy-story-2/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|long shot|2019":{
 "id":459992,
@@ -1700,7 +1695,7 @@
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/459992-long-shot/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bad times at the el royale|2018":{
 "id":446021,
@@ -1711,12 +1706,12 @@
 "Mystery"
 ],
 "providers":[
-"Disney+",
 "HBO Max Amazon Channel",
-"Cinemax Amazon Channel"
+"Cinemax Amazon Channel",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/446021-bad-times-at-the-el-royale/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|coherence|2013":{
 "id":220289,
@@ -1732,7 +1727,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/220289-coherence/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|three billboards outside ebbing, missouri|2017":{
 "id":359940,
@@ -1748,7 +1743,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/359940-three-billboards-outside-ebbing-missouri/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|adaptation.|2002":{
 "id":2757,
@@ -1764,7 +1759,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/2757-adaptation/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|always be my maybe|2019":{
 "id":513576,
@@ -1778,7 +1773,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/513576-always-be-my-maybe/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|halloween|2018":{
 "id":948,
@@ -1794,7 +1789,7 @@
 "AMC Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/948-halloween/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|raw|2016":{
 "id":393519,
@@ -1806,7 +1801,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/393519-grave/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|logan|2017":{
 "id":263115,
@@ -1820,7 +1815,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/263115-logan/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lego batman movie|2017":{
 "id":324849,
@@ -1835,7 +1830,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/324849-the-lego-batman-movie/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|room|2015":{
 "id":264644,
@@ -1851,7 +1846,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/264644-room/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spotlight|2015":{
 "id":314365,
@@ -1867,7 +1862,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/314365-spotlight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|creed|2015":{
 "id":312221,
@@ -1879,10 +1874,10 @@
 "providers":[
 "Prime Video",
 "HBO Max Amazon Channel",
-"Paramount Plus Essential"
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/312221-creed/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the invitation|2015":{
 "id":306947,
@@ -1898,7 +1893,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/306947-the-invitation/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lobster|2015":{
 "id":254320,
@@ -1914,7 +1909,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/254320-the-lobster/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lonely island presents: the unauthorized bash brothers experience|2019":{
 "id":604196,
@@ -1928,7 +1923,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/604196-the-lonely-island-presents-the-unauthorized-bash-brothers-experience/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|teen titans go! to the movies|2018":{
 "id":474395,
@@ -1940,7 +1935,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/474395-teen-titans-go-to-the-movies/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the bling ring|2013":{
 "id":96936,
@@ -1956,7 +1951,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/96936-the-bling-ring/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|obvious child|2014":{
 "id":248774,
@@ -1971,7 +1966,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/248774-obvious-child/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ex machina|2015":{
 "id":264660,
@@ -1983,7 +1978,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/264660-ex-machina/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the witch|2015":{
 "id":310131,
@@ -1997,7 +1992,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/310131-the-witch/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|green room|2015":{
 "id":313922,
@@ -2013,7 +2008,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/313922-green-room/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|swiss army man|2016":{
 "id":347031,
@@ -2029,7 +2024,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/347031-swiss-army-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the blackcoat's daughter|2015":{
 "id":334536,
@@ -2044,11 +2039,11 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/334536-the-blackcoat-s-daughter/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|under the silver lake|2018":{
 "id":396461,
-"poster":"/cJ9aKlEgTLYtpYjNqin06YqJRUl.jpg",
+"poster":"/6sq6fOb02zjhguNpi5VOklq6Nj.jpg",
 "runtime":139,
 "genres":[
 "Crime",
@@ -2060,7 +2055,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/396461-under-the-silver-lake/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|donnie darko|2001":{
 "id":141,
@@ -2076,7 +2071,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/141-donnie-darko/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the sixth sense|1999":{
 "id":745,
@@ -2088,11 +2083,10 @@
 ],
 "providers":[
 "Netflix",
-"Disney+",
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/745-the-sixth-sense/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the master|2012":{
 "id":68722,
@@ -2107,7 +2101,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/68722-the-master/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|boogie nights|1997":{
 "id":4995,
@@ -2119,7 +2113,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/4995-boogie-nights/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|magnolia|1999":{
 "id":334,
@@ -2133,7 +2127,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/334-magnolia/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hard eight|1996":{
 "id":8052,
@@ -2149,7 +2143,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/8052-hard-eight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|inherent vice|2014":{
 "id":171274,
@@ -2161,7 +2155,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/171274-inherent-vice/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|looper|2012":{
 "id":59967,
@@ -2177,7 +2171,7 @@
 "Starz Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/59967-looper/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ocean's eleven|2001":{
 "id":161,
@@ -2193,7 +2187,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/161-ocean-s-eleven/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|moon|2009":{
 "id":17431,
@@ -2209,7 +2203,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/17431-moon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|it chapter two|2019":{
 "id":474350,
@@ -2224,7 +2218,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/474350-it-chapter-two/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|aquaman|2018":{
 "id":297802,
@@ -2240,7 +2234,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/297802-aquaman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hustlers|2019":{
 "id":540901,
@@ -2254,7 +2248,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/540901-hustlers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shazam!|2019":{
 "id":287947,
@@ -2270,7 +2264,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/287947-shazam/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|happy death day|2017":{
 "id":440021,
@@ -2286,7 +2280,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/440021-happy-death-day/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|happy death day 2u|2019":{
 "id":512196,
@@ -2298,7 +2292,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/512196-happy-death-day-2u/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|booksmart|2019":{
 "id":505600,
@@ -2313,7 +2307,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/505600-booksmart/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the art of self-defense|2019":{
 "id":480001,
@@ -2329,7 +2323,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/480001-the-art-of-self-defense/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|parasite|2019":{
 "id":496243,
@@ -2343,7 +2337,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/496243-gisaengchung/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i am mother|2019":{
 "id":505948,
@@ -2357,7 +2351,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/505948-i-am-mother/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the autopsy of jane doe|2016":{
 "id":397243,
@@ -2373,7 +2367,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/397243-the-autopsy-of-jane-doe/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|john wick: chapter 3 – parabellum|2019":{
 "id":458156,
@@ -2384,12 +2378,12 @@
 "Thriller"
 ],
 "providers":[
+"fuboTV",
 "Peacock",
-"YouTube TV",
-"Lionsgate+ Amazon Channel"
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/458156-john-wick-chapter-3-parabellum/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|knives out|2019":{
 "id":546554,
@@ -2403,7 +2397,7 @@
 "Lionsgate+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/546554-knives-out/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|high flying bird|2019":{
 "id":510498,
@@ -2416,7 +2410,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/510498-high-flying-bird/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|short term 12|2013":{
 "id":169813,
@@ -2431,7 +2425,7 @@
 "JustWatch TV Plus"
 ],
 "watch_link":"https://www.themoviedb.org/movie/169813-short-term-12/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|primer|2004":{
 "id":14337,
@@ -2443,7 +2437,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/14337-primer/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|upstream color|2013":{
 "id":145197,
@@ -2455,7 +2449,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/145197-upstream-color/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the cabin in the woods|2011":{
 "id":22970,
@@ -2471,7 +2465,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/22970-the-cabin-in-the-woods/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|snowpiercer|2013":{
 "id":110415,
@@ -2487,7 +2481,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/110415-seolgugyeolcha/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|little women|2019":{
 "id":331482,
@@ -2502,7 +2496,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/331482-little-women/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|die hard|1988":{
 "id":562,
@@ -2514,11 +2508,11 @@
 ],
 "providers":[
 "Prime Video",
-"Disney+",
-"Hulu"
+"Hulu",
+"fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/562-die-hard/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ocean's twelve|2004":{
 "id":163,
@@ -2534,7 +2528,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/163-ocean-s-twelve/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|uncut gems|2019":{
 "id":473033,
@@ -2550,7 +2544,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/473033-uncut-gems/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|edge of tomorrow|2014":{
 "id":137113,
@@ -2566,7 +2560,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/137113-edge-of-tomorrow/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|marriage story|2019":{
 "id":492188,
@@ -2579,7 +2573,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/492188-marriage-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the blair witch project|1999":{
 "id":2667,
@@ -2595,7 +2589,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/2667-the-blair-witch-project/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the nightingale|2018":{
 "id":400090,
@@ -2611,7 +2605,7 @@
 "Shudder"
 ],
 "watch_link":"https://www.themoviedb.org/movie/400090-the-nightingale/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lord of the rings: the return of the king|2003":{
 "id":122,
@@ -2622,12 +2616,12 @@
 "Fantasy"
 ],
 "providers":[
-"fuboTV",
 "HBO Max Amazon Channel",
-"YouTube TV"
+"YouTube TV",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/122-the-lord-of-the-rings-the-return-of-the-king/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|brokeback mountain|2005":{
 "id":142,
@@ -2639,7 +2633,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/142-brokeback-mountain/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|train to busan|2016":{
 "id":396535,
@@ -2654,7 +2648,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/396535-busanhaeng/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|10 cloverfield lane|2016":{
 "id":333371,
@@ -2670,7 +2664,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/333371-10-cloverfield-lane/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|it follows|2014":{
 "id":270303,
@@ -2686,7 +2680,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/270303-it-follows/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|color out of space|2019":{
 "id":548473,
@@ -2702,7 +2696,7 @@
 "AMC+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/548473-color-out-of-space/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the talented mr. ripley|1999":{
 "id":1213,
@@ -2718,7 +2712,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1213-the-talented-mr-ripley/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mandy|2018":{
 "id":460885,
@@ -2734,7 +2728,7 @@
 "AMC+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/460885-mandy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|we need to talk about kevin|2011":{
 "id":71859,
@@ -2750,7 +2744,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/71859-we-need-to-talk-about-kevin/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the laundromat|2019":{
 "id":517909,
@@ -2764,7 +2758,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/517909-the-laundromat/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the platform|2019":{
 "id":619264,
@@ -2778,7 +2772,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/619264-el-hoyo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|portrait of a lady on fire|2019":{
 "id":531428,
@@ -2793,7 +2787,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/531428-portrait-de-la-jeune-fille-en-feu/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|doctor sleep|2019":{
 "id":501170,
@@ -2805,7 +2799,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/501170-doctor-sleep/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|devs|2020":{
 "id":620481,
@@ -2816,7 +2810,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|onward|2020":{
 "id":508439,
@@ -2830,7 +2824,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/508439-onward/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|28 days later|2002":{
 "id":170,
@@ -2842,7 +2836,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/170-28-days-later/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the girl with all the gifts|2016":{
 "id":375366,
@@ -2858,7 +2852,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/375366-the-girl-with-all-the-gifts/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|beastie boys story|2020":{
 "id":664416,
@@ -2873,7 +2867,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/664416-beastie-boys-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|minding the gap|2018":{
 "id":489985,
@@ -2886,7 +2880,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/489985-minding-the-gap/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ocean's thirteen|2007":{
 "id":298,
@@ -2902,7 +2896,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/298-ocean-s-thirteen/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sinister|2012":{
 "id":82507,
@@ -2918,7 +2912,7 @@
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/82507-sinister/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|her smell|2018":{
 "id":520679,
@@ -2934,7 +2928,7 @@
 "Sundance Now"
 ],
 "watch_link":"https://www.themoviedb.org/movie/520679-her-smell/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|overlord|2018":{
 "id":438799,
@@ -2949,15 +2943,15 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/438799-overlord/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|casino royale|2006":{
 "id":36557,
 "poster":"/lMrxYKKhd4lqRzwUHAy5gcx9PSO.jpg",
 "runtime":144,
 "genres":[
-"Adventure",
-"Action"
+"Action",
+"Crime"
 ],
 "providers":[
 "Prime Video",
@@ -2965,7 +2959,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/36557-casino-royale/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the invisible man|2020":{
 "id":570670,
@@ -2980,7 +2974,7 @@
 "Amazon MX Player"
 ],
 "watch_link":"https://www.themoviedb.org/movie/570670-the-invisible-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shirley|2020":{
 "id":547017,
@@ -2995,7 +2989,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/547017-shirley/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ad astra|2019":{
 "id":419704,
@@ -3007,11 +3001,11 @@
 ],
 "providers":[
 "Netflix",
-"Disney+",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/419704-ad-astra/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hamilton|2020":{
 "id":556574,
@@ -3025,7 +3019,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/556574-hamilton/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|palm springs|2020":{
 "id":587792,
@@ -3039,7 +3033,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/587792-palm-springs/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the heat|2013":{
 "id":136795,
@@ -3053,7 +3047,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/136795-the-heat/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|what if|2013":{
 "id":212716,
@@ -3069,7 +3063,7 @@
 "YouTube Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/212716-what-if/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|jojo rabbit|2019":{
 "id":515001,
@@ -3080,12 +3074,12 @@
 "War"
 ],
 "providers":[
-"Disney+",
 "fuboTV",
-"YouTube TV"
+"YouTube TV",
+"FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/515001-jojo-rabbit/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the last black man in san francisco|2019":{
 "id":522039,
@@ -3096,7 +3090,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/522039-the-last-black-man-in-san-francisco/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|boys state|2020":{
 "id":653723,
@@ -3110,7 +3104,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/653723-boys-state/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|da 5 bloods|2020":{
 "id":581859,
@@ -3124,7 +3118,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/581859-da-5-bloods/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the assistant|2019":{
 "id":627463,
@@ -3139,7 +3133,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/627463-the-assistant/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|swallow|2019":{
 "id":586461,
@@ -3155,7 +3149,7 @@
 "Shudder"
 ],
 "watch_link":"https://www.themoviedb.org/movie/586461-swallow/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the babysitter: killer queen|2020":{
 "id":623491,
@@ -3169,7 +3163,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/623491-the-babysitter-killer-queen/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|gretel & hansel|2020":{
 "id":542224,
@@ -3184,7 +3178,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/542224-gretel-hansel/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|being john malkovich|1999":{
 "id":492,
@@ -3198,7 +3192,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/492-being-john-malkovich/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the truman show|1998":{
 "id":37165,
@@ -3213,7 +3207,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/37165-the-truman-show/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hell house llc|2015":{
 "id":359246,
@@ -3228,8 +3222,8 @@
 "Philo",
 "Brew"
 ],
-"watch_link":"https://www.themoviedb.org/movie/359246-hell-house-llc/watch?locale=US",
-"at":"2026-12-10"
+"watch_link":"https://www.themoviedb.org/movie/359246-proklety-dum/watch?locale=US",
+"at":"2026-12-17"
 },
 "movie|the trial of the chicago 7|2020":{
 "id":556984,
@@ -3243,7 +3237,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/556984-the-trial-of-the-chicago-7/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|host|2020":{
 "id":723072,
@@ -3258,7 +3252,7 @@
 "Shudder"
 ],
 "watch_link":"https://www.themoviedb.org/movie/723072-host/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|scream|1996":{
 "id":4232,
@@ -3274,7 +3268,7 @@
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4232-scream/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|super 8|2011":{
 "id":37686,
@@ -3289,7 +3283,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/37686-super-8/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|aliens|1986":{
 "id":679,
@@ -3301,11 +3295,11 @@
 ],
 "providers":[
 "Netflix",
-"Disney+",
-"Hulu"
+"Hulu",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/679-aliens/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the queen's gambit|2020":{
 "id":784047,
@@ -3318,7 +3312,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/784047-creating-the-queen-s-gambit/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|high fidelity|2000":{
 "id":243,
@@ -3330,7 +3324,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/243-high-fidelity/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bridesmaids|2011":{
 "id":55721,
@@ -3345,23 +3339,23 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/55721-bridesmaids/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mission: impossible – rogue nation|2015":{
 "id":177677,
-"poster":"/mXwC63mlpijqllhoeGnKBGgPtBa.jpg",
+"poster":"/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
 "runtime":131,
 "genres":[
 "Action",
 "Adventure"
 ],
 "providers":[
-"Disney+",
 "Paramount Plus Premium",
-"Paramount Plus Essential"
+"Paramount Plus Essential",
+"Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/177677-mission-impossible-rogue-nation/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|21 jump street|2012":{
 "id":64688,
@@ -3377,7 +3371,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/64688-21-jump-street/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|run|2020":{
 "id":546121,
@@ -3391,7 +3385,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/546121-run/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|contagion|2011":{
 "id":39538,
@@ -3407,7 +3401,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/39538-contagion/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|never rarely sometimes always|2020":{
 "id":595671,
@@ -3421,7 +3415,7 @@
 "Amazon MX Player"
 ],
 "watch_link":"https://www.themoviedb.org/movie/595671-never-rarely-sometimes-always/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mank|2020":{
 "id":614560,
@@ -3435,7 +3429,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/614560-mank/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sound of metal|2019":{
 "id":502033,
@@ -3451,7 +3445,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/502033-sound-of-metal/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|22 jump street|2014":{
 "id":187017,
@@ -3467,7 +3461,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/187017-22-jump-street/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|zoolander|2001":{
 "id":9398,
@@ -3482,7 +3476,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9398-zoolander/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|black christmas|2019":{
 "id":551808,
@@ -3493,12 +3487,12 @@
 "Mystery"
 ],
 "providers":[
-"Disney+",
 "Philo",
-"Starz Amazon Channel"
+"Starz Amazon Channel",
+"Starz"
 ],
 "watch_link":"https://www.themoviedb.org/movie/551808-black-christmas/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|tenet|2020":{
 "id":577922,
@@ -3512,7 +3506,7 @@
 "VIX "
 ],
 "watch_link":"https://www.themoviedb.org/movie/577922-tenet/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|moneyball|2011":{
 "id":60308,
@@ -3525,7 +3519,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/60308-moneyball/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|free solo|2018":{
 "id":515042,
@@ -3541,7 +3535,7 @@
 "fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/515042-free-solo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|soul|2020":{
 "id":508442,
@@ -3552,10 +3546,11 @@
 "Drama"
 ],
 "providers":[
-"Disney+"
+"Disney+",
+"fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/508442-soul/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|paranormal activity 3|2011":{
 "id":72571,
@@ -3571,7 +3566,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/72571-paranormal-activity-3/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|she dies tomorrow|2020":{
 "id":664297,
@@ -3586,7 +3581,7 @@
 "Plex"
 ],
 "watch_link":"https://www.themoviedb.org/movie/664297-she-dies-tomorrow/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|lovers rock|2020":{
 "missed":"2026-12-10"
@@ -3602,7 +3597,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/653574-dick-johnson-is-dead/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|possessor|2020":{
 "id":435615,
@@ -3616,7 +3611,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/435615-possessor/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rashomon|1950":{
 "id":548,
@@ -3632,7 +3627,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nightcrawler|2014":{
 "id":242582,
@@ -3648,7 +3643,7 @@
 "Shout! Factory Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/242582-nightcrawler/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|judas and the black messiah|2021":{
 "id":583406,
@@ -3660,7 +3655,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/583406-judas-and-the-black-messiah/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|margaret|2011":{
 "id":44754,
@@ -3673,7 +3668,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/44754-margaret/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blue ruin|2013":{
 "id":188166,
@@ -3689,7 +3684,7 @@
 "Starz Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/188166-blue-ruin/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the dark knight rises|2012":{
 "id":49026,
@@ -3705,7 +3700,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/49026-the-dark-knight-rises/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|derek delgaudio's in & of itself|2020":{
 "id":681459,
@@ -3719,7 +3714,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/681459-derek-delgaudio-s-in-of-itself/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nomadland|2020":{
 "id":581734,
@@ -3730,7 +3725,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/581734-nomadland/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|burning|2018":{
 "id":491584,
@@ -3746,7 +3741,7 @@
 "Fandor Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/491584-beoning/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|wandavision|2021":{
 "missed":"2026-12-10"
@@ -3764,7 +3759,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/530723-bad-education/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|another round|2020":{
 "id":580175,
@@ -3779,7 +3774,7 @@
 "MUBI"
 ],
 "watch_link":"https://www.themoviedb.org/movie/580175-druk/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|attack the block|2011":{
 "id":59678,
@@ -3791,7 +3786,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/59678-attack-the-block/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|no country for old men|2007":{
 "id":6977,
@@ -3807,7 +3802,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/6977-no-country-for-old-men/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the old guard|2020":{
 "id":547016,
@@ -3821,7 +3816,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/547016-the-old-guard/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|godzilla vs. kong|2021":{
 "id":399566,
@@ -3837,7 +3832,7 @@
 "tru TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/399566-godzilla-vs-kong/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|barb & star go to vista del mar|2021":{
 "id":595813,
@@ -3852,7 +3847,7 @@
 "FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/595813-barb-star-go-to-vista-del-mar/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|minority report|2002":{
 "id":180,
@@ -3868,7 +3863,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/180-minority-report/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|two distant strangers|2020":{
 "id":787428,
@@ -3881,7 +3876,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/787428-two-distant-strangers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ma rainey's black bottom|2020":{
 "id":615667,
@@ -3895,7 +3890,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/615667-ma-rainey-s-black-bottom/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|star trek vi: the undiscovered country|1991":{
 "id":174,
@@ -3911,7 +3906,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/174-star-trek-vi-the-undiscovered-country/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|promising young woman|2020":{
 "id":582014,
@@ -3926,7 +3921,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/582014-promising-young-woman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hot rod|2007":{
 "id":10074,
@@ -3941,7 +3936,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/10074-hot-rod/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|memento|2000":{
 "id":77,
@@ -3957,7 +3952,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/77-memento/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sneakers|1992":{
 "id":2322,
@@ -3969,7 +3964,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/2322-sneakers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|wolfwalkers|2020":{
 "id":441130,
@@ -3984,7 +3979,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/441130-wolfwalkers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|batman|1989":{
 "id":268,
@@ -4000,7 +3995,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/268-batman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the mitchells vs. the machines|2021":{
 "id":501929,
@@ -4014,7 +4009,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/501929-the-mitchells-vs-the-machines/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mare of easttown|2021":{
 "missed":"2026-12-10"
@@ -4029,7 +4024,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/467909-in-the-heights/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|let them all talk|2020":{
 "id":623856,
@@ -4044,7 +4039,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/623856-let-them-all-talk/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|batman returns|1992":{
 "id":364,
@@ -4060,11 +4055,11 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/364-batman-returns/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a.i. artificial intelligence|2001":{
 "id":644,
-"poster":"/wnUAcUrMRGPPZUDroLeZhSjLkuu.jpg",
+"poster":"/sSQKOI77EVSPPzp8fHzezRDDoV6.jpg",
 "runtime":146,
 "genres":[
 "Drama",
@@ -4074,7 +4069,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/644-a-i-artificial-intelligence/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|batman forever|1995":{
 "id":414,
@@ -4090,7 +4085,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/414-batman-forever/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|no sudden move|2021":{
 "id":649409,
@@ -4105,7 +4100,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/649409-no-sudden-move/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|harry potter and the philosopher's stone|2001":{
 "id":671,
@@ -4120,7 +4115,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/671-harry-potter-and-the-philosopher-s-stone/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|black widow|2021":{
 "id":497698,
@@ -4134,7 +4129,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/497698-black-widow/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|loki|2021":{
 "id":846214,
@@ -4148,7 +4143,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/846214-the-good-the-bart-and-the-loki/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|fear street: 1994|2021":{
 "id":591273,
@@ -4162,7 +4157,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/591273-fear-street-1994/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|fear street: 1978|2021":{
 "id":591274,
@@ -4176,7 +4171,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/591274-fear-street-1978/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the princess bride|1987":{
 "id":2493,
@@ -4192,7 +4187,7 @@
 "AMC Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/2493-the-princess-bride/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|best in show|2000":{
 "id":13785,
@@ -4207,7 +4202,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/13785-best-in-show/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the empty man|2020":{
 "id":516632,
@@ -4218,12 +4213,12 @@
 "Mystery"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/516632-the-empty-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|stand by me|1986":{
 "id":235,
@@ -4237,7 +4232,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/235-stand-by-me/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the suicide squad|2021":{
 "id":436969,
@@ -4253,7 +4248,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/436969-the-suicide-squad/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|coda|2021":{
 "id":776503,
@@ -4268,7 +4263,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/776503-coda/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|midnight mass|2021":{
 "id":714995,
@@ -4284,7 +4279,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/714995-the-manson-brothers-midnight-zombie-massacre/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|squid game|2021":{
 "missed":"2026-12-10"
@@ -4303,7 +4298,7 @@
 "TNT"
 ],
 "watch_link":"https://www.themoviedb.org/movie/438631-dune/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blood simple|1984":{
 "id":11368,
@@ -4319,7 +4314,7 @@
 "Cinemax Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/11368-blood-simple/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|scream 2|1997":{
 "id":4233,
@@ -4335,7 +4330,7 @@
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4233-scream-2/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|michael clayton|2007":{
 "id":4566,
@@ -4347,7 +4342,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/4566-michael-clayton/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|silence|2016":{
 "id":68730,
@@ -4361,7 +4356,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/68730-silence/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|plus one|2019":{
 "id":508101,
@@ -4377,7 +4372,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/508101-plus-one/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|if beale street could talk|2018":{
 "id":465914,
@@ -4393,7 +4388,7 @@
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/465914-if-beale-street-could-talk/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|king richard|2021":{
 "id":614917,
@@ -4405,7 +4400,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/614917-king-richard/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shang-chi and the legend of the ten rings|2021":{
 "id":566525,
@@ -4419,7 +4414,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/566525-shang-chi-and-the-legend-of-the-ten-rings/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spy|2015":{
 "id":238713,
@@ -4433,7 +4428,7 @@
 "Starz Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/238713-spy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the power of the dog|2021":{
 "id":600583,
@@ -4447,7 +4442,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/600583-the-power-of-the-dog/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hawkeye|2021":{
 "id":936643,
@@ -4460,7 +4455,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/936643-marvel-studios-assembled-the-making-of-hawkeye/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i may destroy you|2020":{
 "missed":"2026-12-10"
@@ -4479,7 +4474,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/634649-spider-man-no-way-home/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|don't look up|2021":{
 "id":646380,
@@ -4493,7 +4488,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/646380-don-t-look-up/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|annette|2021":{
 "id":424277,
@@ -4509,7 +4504,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/424277-annette/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lost daughter|2021":{
 "id":554230,
@@ -4522,7 +4517,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/554230-the-lost-daughter/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|jennifer's body|2009":{
 "id":19994,
@@ -4533,12 +4528,11 @@
 "Comedy"
 ],
 "providers":[
-"Disney+",
 "Criterion Channel",
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/19994-jennifer-s-body/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|zola|2020":{
 "id":539565,
@@ -4552,7 +4546,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/539565-zola/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the matrix resurrections|2021":{
 "id":624860,
@@ -4564,7 +4558,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/624860-the-matrix-resurrections/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|station eleven|2021":{
 "missed":"2026-12-10"
@@ -4579,7 +4573,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/635731-pig/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|shithouse|2020":{
 "id":637053,
@@ -4595,7 +4589,7 @@
 "Sundance Now"
 ],
 "watch_link":"https://www.themoviedb.org/movie/637053-shithouse/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|minari|2020":{
 "id":615643,
@@ -4610,7 +4604,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/615643-minari/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nightmare alley|2021":{
 "id":597208,
@@ -4621,12 +4615,12 @@
 "Drama"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/597208-nightmare-alley/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the green knight|2021":{
 "id":559907,
@@ -4642,7 +4636,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/559907-the-green-knight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i want you back|2022":{
 "id":680860,
@@ -4658,7 +4652,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/680860-i-want-you-back/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the last duel|2021":{
 "id":617653,
@@ -4669,12 +4663,12 @@
 "History"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the beatles: get back|2021":{
 "id":923403,
@@ -4686,7 +4680,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|titane|2021":{
 "id":630240,
@@ -4701,7 +4695,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/630240-titane/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|licorice pizza|2021":{
 "id":718032,
@@ -4713,7 +4707,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/718032-licorice-pizza/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|summer of soul (...or, when the revolution could not be televised)|2021":{
 "id":776527,
@@ -4728,7 +4722,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/776527-summer-of-soul-or-when-the-revolution-could-not-be-televised/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|west side story|2021":{
 "id":511809,
@@ -4744,7 +4738,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/511809-west-side-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|turning red|2022":{
 "id":508947,
@@ -4758,7 +4752,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/508947-turning-red/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the batman|2022":{
 "id":414906,
@@ -4773,7 +4767,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/414906-the-batman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|prisoners|2013":{
 "id":146233,
@@ -4788,7 +4782,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/146233-prisoners/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the worst person in the world|2021":{
 "id":660120,
@@ -4803,7 +4797,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/660120-verdens-verste-menneske/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|last night in soho|2021":{
 "id":576845,
@@ -4818,7 +4812,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/576845-last-night-in-soho/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the northman|2022":{
 "id":639933,
@@ -4833,7 +4827,7 @@
 "Fandango at Home Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/639933-the-northman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bad axe|2022":{
 "id":934293,
@@ -4848,7 +4842,7 @@
 "Sundance Now"
 ],
 "watch_link":"https://www.themoviedb.org/movie/934293-bad-axe/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the french dispatch of the liberty, kansas evening sun|2021":{
 "id":542178,
@@ -4864,7 +4858,7 @@
 "FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/542178-the-french-dispatch-of-the-liberty-kansas-evening-sun/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|inside man|2006":{
 "id":388,
@@ -4880,7 +4874,7 @@
 "Starz"
 ],
 "watch_link":"https://www.themoviedb.org/movie/388-inside-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|x|2022":{
 "id":760104,
@@ -4891,7 +4885,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/760104-x/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|north by northwest|1959":{
 "id":213,
@@ -4906,7 +4900,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/213-north-by-northwest/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the girl with the dragon tattoo|2011":{
 "id":65754,
@@ -4918,7 +4912,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/65754-the-girl-with-the-dragon-tattoo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rrr|2022":{
 "id":579974,
@@ -4932,7 +4926,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/579974-raudrm-rnm-rudhirm/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|everything everywhere all at once|2022":{
 "id":545611,
@@ -4944,7 +4938,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/545611-everything-everywhere-all-at-once/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nope|2022":{
 "id":762504,
@@ -4958,7 +4952,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/762504-nope/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|prey|2022":{
 "id":766507,
@@ -4969,11 +4963,10 @@
 "Action"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/766507-prey/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|goodfellas|1990":{
 "id":769,
@@ -4987,7 +4980,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/769-goodfellas/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the black phone|2021":{
 "id":756999,
@@ -5001,7 +4994,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/756999-the-black-phone/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|c'mon c'mon|2021":{
 "id":632617,
@@ -5016,7 +5009,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/632617-c-mon-c-mon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the unbearable weight of massive talent|2022":{
 "id":648579,
@@ -5030,7 +5023,7 @@
 "MovieSphere+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/648579-the-unbearable-weight-of-massive-talent/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|popstar: never stop never stopping|2016":{
 "id":341012,
@@ -5042,7 +5035,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/341012-popstar-never-stop-never-stopping/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lost boys|1987":{
 "id":1547,
@@ -5054,7 +5047,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1547-the-lost-boys/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|speak no evil|2022":{
 "id":833339,
@@ -5070,7 +5063,7 @@
 "Shudder Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/833339-speak-no-evil/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|barbarian|2022":{
 "id":913290,
@@ -5081,12 +5074,12 @@
 "Mystery"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/913290-barbarian/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the lost city of z|2016":{
 "id":314095,
@@ -5102,7 +5095,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/314095-the-lost-city-of-z/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|barry lyndon|1975":{
 "id":3175,
@@ -5116,7 +5109,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/3175-barry-lyndon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|full metal jacket|1987":{
 "id":600,
@@ -5131,7 +5124,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/600-full-metal-jacket/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|glass onion|2022":{
 "id":661374,
@@ -5145,7 +5138,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/661374-glass-onion-a-knives-out-mystery/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|avatar: the way of water|2022":{
 "id":76600,
@@ -5159,7 +5152,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/76600-avatar-the-way-of-water/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bodies bodies bodies|2022":{
 "id":520023,
@@ -5171,7 +5164,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/520023-bodies-bodies-bodies/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|tár|2022":{
 "id":817758,
@@ -5185,7 +5178,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/817758-tar/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|fleishman is in trouble|2022":{
 "missed":"2026-12-10"
@@ -5199,12 +5192,12 @@
 "Comedy"
 ],
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/674324-the-banshees-of-inisherin/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|armageddon time|2022":{
 "id":615952,
@@ -5217,7 +5210,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/615952-armageddon-time/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the fabelmans|2022":{
 "id":804095,
@@ -5227,11 +5220,10 @@
 "Drama"
 ],
 "providers":[
-"Peacock",
-"Fandango at Home Free"
+"Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/804095-the-fabelmans/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the right to read|2023":{
 "id":1076336,
@@ -5246,7 +5238,7 @@
 "YouTube Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1076336-the-right-to-read/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dungeons & dragons: honor among thieves|2023":{
 "id":493529,
@@ -5262,7 +5254,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/493529-dungeons-dragons-honor-among-thieves/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|catch me if you can|2002":{
 "id":640,
@@ -5278,7 +5270,7 @@
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/640-catch-me-if-you-can/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|men|2022":{
 "id":607,
@@ -5294,7 +5286,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/607-men-in-black/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|annihilation|2018":{
 "id":300668,
@@ -5310,7 +5302,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/300668-annihilation/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the sting|1973":{
 "id":9277,
@@ -5326,7 +5318,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9277-the-sting/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|master and commander: the far side of the world|2003":{
 "id":8619,
@@ -5338,7 +5330,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/8619-master-and-commander-the-far-side-of-the-world/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|cast away|2000":{
 "id":8358,
@@ -5350,10 +5342,11 @@
 ],
 "providers":[
 "Hulu",
-"Wonder Project Amazon Channel"
+"Philo",
+"TNT"
 ],
 "watch_link":"https://www.themoviedb.org/movie/8358-cast-away/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|babylon|2022":{
 "id":615777,
@@ -5369,7 +5362,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/615777-babylon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|crimes of the future|2022":{
 "id":819876,
@@ -5383,7 +5376,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/819876-crimes-of-the-future/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|almost famous|2000":{
 "id":786,
@@ -5399,7 +5392,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/786-almost-famous/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|beau is afraid|2023":{
 "id":798286,
@@ -5415,7 +5408,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/798286-beau-is-afraid/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|magic mike xxl|2015":{
 "id":264999,
@@ -5431,7 +5424,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/264999-magic-mike-xxl/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|magic mike's last dance|2023":{
 "id":906221,
@@ -5443,10 +5436,11 @@
 ],
 "providers":[
 "HBO Max Amazon Channel",
-"HBO Max"
+"TNT",
+"TBS"
 ],
 "watch_link":"https://www.themoviedb.org/movie/906221-magic-mike-s-last-dance/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|evil dead ii|1987":{
 "id":765,
@@ -5462,7 +5456,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/765-evil-dead-ii/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the royal tenenbaums|2001":{
 "id":9428,
@@ -5476,7 +5470,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9428-the-royal-tenenbaums/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rye lane|2023":{
 "id":1049638,
@@ -5487,11 +5481,10 @@
 "Romance"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1049638-rye-lane/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the nice guys|2016":{
 "id":290250,
@@ -5506,7 +5499,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/290250-the-nice-guys/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bros|2022":{
 "id":614939,
@@ -5520,7 +5513,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/614939-bros/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|jaws|1975":{
 "id":578,
@@ -5535,7 +5528,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/578-jaws/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|asteroid city|2023":{
 "id":747188,
@@ -5551,7 +5544,7 @@
 "Fandango at Home Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/747188-asteroid-city/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|evil dead rise|2023":{
 "id":713704,
@@ -5567,7 +5560,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/713704-evil-dead-rise/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sympathy for mr. vengeance|2002":{
 "id":4689,
@@ -5595,11 +5588,10 @@
 ],
 "providers":[
 "Shudder Amazon Channel",
-"Shudder Apple TV channel",
-"Pluto TV"
+"Shudder Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4550-chinjeolhan-geumjassi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|synecdoche, new york|2008":{
 "id":4960,
@@ -5613,7 +5605,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4960-synecdoche-new-york/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|oppenheimer|2023":{
 "id":872585,
@@ -5628,7 +5620,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/872585-oppenheimer/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|barbie|2023":{
 "id":346698,
@@ -5640,11 +5632,10 @@
 ],
 "providers":[
 "HBO Max Amazon Channel",
-"TNT",
-"TBS"
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/346698-barbie/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the ballad of buster scruggs|2018":{
 "id":537996,
@@ -5658,7 +5649,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/537996-the-ballad-of-buster-scruggs/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|talk to me|2022":{
 "id":1008042,
@@ -5669,7 +5660,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1008042-talk-to-me/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|are you there god? it's me, margaret.|2023":{
 "id":555285,
@@ -5683,7 +5674,7 @@
 "Lionsgate+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/555285-are-you-there-god-it-s-me-margaret/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|braveheart|1995":{
 "id":197,
@@ -5699,7 +5690,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/197-braveheart/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|beef|2023":{
 "id":1167019,
@@ -5713,7 +5704,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1167019-super-beef/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|under the skin|2013":{
 "id":97370,
@@ -5728,7 +5719,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/97370-under-the-skin/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|john wick: chapter 4|2023":{
 "id":603692,
@@ -5739,12 +5730,12 @@
 "Thriller"
 ],
 "providers":[
+"fuboTV",
 "Peacock",
-"YouTube TV",
-"Lionsgate+ Amazon Channel"
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/603692-john-wick-chapter-4/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|theater camp|2023":{
 "id":986054,
@@ -5755,7 +5746,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/986054-theater-camp/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|birds of prey (and the fantabulous emancipation of one harley quinn)|2020":{
 "id":495764,
@@ -5771,7 +5762,7 @@
 "Cinemax Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/495764-birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|cue the strings - a film about low|2023":{
 "id":1110559,
@@ -5782,7 +5773,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|40 below: the toughest race in the world|2023":{
 "id":1110555,
@@ -5793,7 +5784,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1110555-40-below-the-toughest-race-in-the-world/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the wonderful story of henry sugar|2023":{
 "id":923939,
@@ -5807,7 +5798,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/923939-the-wonderful-story-of-henry-sugar/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|no one will save you|2023":{
 "id":820609,
@@ -5822,7 +5813,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/820609-no-one-will-save-you/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the rat catcher|2023":{
 "id":1172674,
@@ -5835,7 +5826,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1172674-the-rat-catcher/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the swan|2023":{
 "id":1172675,
@@ -5849,7 +5840,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1172675-the-swan/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|pearl|2022":{
 "id":949423,
@@ -5860,7 +5851,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/949423-pearl/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the curious case of benjamin button|2008":{
 "id":4922,
@@ -5876,7 +5867,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4922-the-curious-case-of-benjamin-button/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|killers of the flower moon|2023":{
 "id":466420,
@@ -5891,7 +5882,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/466420-killers-of-the-flower-moon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|stop making sense|1984":{
 "id":24128,
@@ -5907,7 +5898,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/24128-stop-making-sense/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the fall of the house of usher|2023":{
 "missed":"2026-12-10"
@@ -5926,7 +5917,7 @@
 "fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/569094-spider-man-across-the-spider-verse/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the killer|2023":{
 "id":800158,
@@ -5940,7 +5931,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/800158-the-killer/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blue velvet|1986":{
 "id":793,
@@ -5956,7 +5947,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/793-blue-velvet/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|first man|2018":{
 "id":369972,
@@ -5968,7 +5959,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/369972-first-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|indiana jones and the dial of destiny|2023":{
 "id":335977,
@@ -5982,7 +5973,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/335977-indiana-jones-and-the-dial-of-destiny/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|may december|2023":{
 "id":839369,
@@ -5995,7 +5986,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/839369-may-december/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|how to blow up a pipeline|2022":{
 "id":1008048,
@@ -6009,7 +6000,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1008048-how-to-blow-up-a-pipeline/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the boy and the heron|2023":{
 "id":508883,
@@ -6024,7 +6015,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/508883-jun-tachihadou-sheng-kiruka/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|leave the world behind|2023":{
 "id":726209,
@@ -6038,7 +6029,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/726209-leave-the-world-behind/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|knock at the cabin|2023":{
 "id":631842,
@@ -6053,7 +6044,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/631842-knock-at-the-cabin/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|showing up|2022":{
 "id":790416,
@@ -6068,7 +6059,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/790416-showing-up/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|oldboy|2003":{
 "id":670,
@@ -6082,7 +6073,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/670-oldeuboi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|poor things|2023":{
 "id":792307,
@@ -6093,11 +6084,10 @@
 "Romance"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/792307-poor-things/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the creator|2023":{
 "id":670292,
@@ -6108,11 +6098,10 @@
 "Action"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/670292-the-creator/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|maestro|2023":{
 "id":523607,
@@ -6126,7 +6115,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/523607-maestro/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|jackie brown|1997":{
 "id":184,
@@ -6141,7 +6130,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/184-jackie-brown/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the holdovers|2023":{
 "id":840430,
@@ -6156,7 +6145,7 @@
 "Fandango at Home Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/840430-the-holdovers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|out of sight|1998":{
 "id":1389,
@@ -6168,7 +6157,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1389-out-of-sight/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the zone of interest|2023":{
 "id":467244,
@@ -6180,7 +6169,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/467244-the-zone-of-interest/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|aftersun|2022":{
 "id":965150,
@@ -6194,7 +6183,7 @@
 "JustWatch TV Free"
 ],
 "watch_link":"https://www.themoviedb.org/movie/965150-aftersun/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|past lives|2023":{
 "id":666277,
@@ -6210,7 +6199,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/666277-past-lives/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|anatomy of a fall|2023":{
 "id":915935,
@@ -6226,7 +6215,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/915935-anatomie-d-une-chute/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mad god|2021":{
 "id":846867,
@@ -6242,7 +6231,7 @@
 "Shudder"
 ],
 "watch_link":"https://www.themoviedb.org/movie/846867-mad-god/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|priscilla|2023":{
 "id":1020006,
@@ -6253,7 +6242,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1020006-priscilla/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|true grit|2010":{
 "id":44264,
@@ -6269,7 +6258,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/44264-true-grit/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dune: part two|2024":{
 "id":693134,
@@ -6285,7 +6274,7 @@
 "TNT"
 ],
 "watch_link":"https://www.themoviedb.org/movie/693134-dune-part-two/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the last temptation of christ|1988":{
 "id":11051,
@@ -6296,7 +6285,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/11051-the-last-temptation-of-christ/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|love lies bleeding|2024":{
 "id":948549,
@@ -6312,7 +6301,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/948549-love-lies-bleeding/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|infinity pool|2023":{
 "id":667216,
@@ -6327,7 +6316,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/667216-infinity-pool/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the royal hotel|2023":{
 "id":944952,
@@ -6342,7 +6331,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/944952-the-royal-hotel/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the texas chain saw massacre|1974":{
 "id":30497,
@@ -6357,7 +6346,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/30497-the-texas-chain-saw-massacre/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|eraserhead|1977":{
 "id":985,
@@ -6373,7 +6362,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/985-eraserhead/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|twin peaks: the return|2017":{
 "id":497603,
@@ -6384,7 +6373,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|twin peaks|1989":{
 "id":452522,
@@ -6396,7 +6385,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mission: impossible – dead reckoning|2023":{
 "id":575264,
@@ -6412,7 +6401,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/575264-mission-impossible-dead-reckoning-part-one/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|all of us strangers|2023":{
 "id":994108,
@@ -6423,11 +6412,10 @@
 "Drama"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/994108-all-of-us-strangers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the elephant man|1980":{
 "id":1955,
@@ -6441,7 +6429,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1955-the-elephant-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|minnesota mean|2023":{
 "id":1000728,
@@ -6456,7 +6444,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1000728-minnesota-mean/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|twin peaks: fire walk with me|1992":{
 "id":1923,
@@ -6472,7 +6460,7 @@
 "Cinemax Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1923-twin-peaks-fire-walk-with-me/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|civil war|2024":{
 "id":929590,
@@ -6484,7 +6472,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/929590-civil-war/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|baby reindeer|2024":{
 "missed":"2026-12-10"
@@ -6503,7 +6491,7 @@
 "Paramount+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/937287-challengers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|paprika|2006":{
 "id":4977,
@@ -6518,7 +6506,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4977-papurika/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|crouching tiger, hidden dragon|2000":{
 "id":146,
@@ -6530,7 +6518,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/146-wo-hu-cang-long/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bottoms|2023":{
 "id":814776,
@@ -6541,7 +6529,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/814776-bottoms/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|godzilla minus one|2023":{
 "id":940721,
@@ -6555,7 +6543,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/940721-gojira-1-0/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the iron claw|2023":{
 "id":850165,
@@ -6567,7 +6555,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/850165-the-iron-claw/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|american fiction|2023":{
 "id":1056360,
@@ -6581,7 +6569,7 @@
 "Prime Video"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1056360-american-fiction/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dream scenario|2023":{
 "id":823482,
@@ -6597,7 +6585,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/823482-dream-scenario/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bones and all|2022":{
 "id":791177,
@@ -6609,7 +6597,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/791177-bones-and-all/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|call me by your name|2017":{
 "id":398818,
@@ -6623,7 +6611,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/398818-call-me-by-your-name/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|napoleon|2023":{
 "id":753342,
@@ -6638,7 +6626,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/753342-napoleon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hit man|2023":{
 "id":974635,
@@ -6652,7 +6640,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/974635-hit-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|longlegs|2024":{
 "id":1226578,
@@ -6663,11 +6651,11 @@
 "Horror"
 ],
 "providers":[
-"Hulu",
+"Netflix",
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1226578-longlegs/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|girls state|2024":{
 "id":986355,
@@ -6681,7 +6669,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/986355-girls-state/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|coreys|2024":{
 "id":1397562,
@@ -6693,7 +6681,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dog day afternoon|1975":{
 "id":968,
@@ -6707,7 +6695,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/968-dog-day-afternoon/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|12 angry men|1957":{
 "id":389,
@@ -6722,7 +6710,7 @@
 "MGM+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/389-12-angry-men/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the quick and the dead|1995":{
 "id":12106,
@@ -6737,7 +6725,7 @@
 "AMC Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/12106-the-quick-and-the-dead/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the straight story|1999":{
 "id":404,
@@ -6750,7 +6738,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/movie/404-the-straight-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|furiosa: a mad max saga|2024":{
 "id":786892,
@@ -6766,7 +6754,7 @@
 "Cinemax Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/786892-furiosa-a-mad-max-saga/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dawn of the planet of the apes|2014":{
 "id":119450,
@@ -6782,7 +6770,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/119450-dawn-of-the-planet-of-the-apes/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|twin peaks: the missing pieces|2014":{
 "id":284457,
@@ -6796,7 +6784,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/284457-twin-peaks-the-missing-pieces/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|lost highway|1997":{
 "id":638,
@@ -6810,7 +6798,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/638-lost-highway/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|rebel ridge|2024":{
 "id":646097,
@@ -6824,7 +6812,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/646097-rebel-ridge/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|oculus|2013":{
 "id":157547,
@@ -6839,7 +6827,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/157547-oculus/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nosferatu|1922":{
 "id":653,
@@ -6855,7 +6843,7 @@
 "AMC+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/653-nosferatu-eine-symphonie-des-grauens/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|caddo lake|2024":{
 "id":863873,
@@ -6870,7 +6858,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/863873-caddo-lake/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a quiet place: day one|2024":{
 "id":762441,
@@ -6886,7 +6874,7 @@
 "MGM+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/762441-a-quiet-place-day-one/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|possession|1981":{
 "id":21484,
@@ -6901,7 +6889,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/21484-possession/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i saw the tv glow|2024":{
 "id":858017,
@@ -6913,7 +6901,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/858017-i-saw-the-tv-glow/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|cuckoo|2024":{
 "id":869291,
@@ -6928,7 +6916,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/869291-cuckoo/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the fall guy|2024":{
 "id":746036,
@@ -6940,7 +6928,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/746036-the-fall-guy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|will & harper|2024":{
 "id":1214506,
@@ -6954,7 +6942,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1214506-will-harper/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|kinds of kindness|2024":{
 "id":1029955,
@@ -6964,11 +6952,9 @@
 "Comedy",
 "Drama"
 ],
-"providers":[
-"Disney+"
-],
+"providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1029955-kinds-of-kindness/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dìdi (弟弟)|2024":{
 "id":1158915,
@@ -6984,7 +6970,7 @@
 "Starz"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1158915-didi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|heretic|2024":{
 "id":1138194,
@@ -7000,7 +6986,7 @@
 "Cinemax Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1138194-heretic/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the substance|2024":{
 "id":933260,
@@ -7016,7 +7002,7 @@
 "MUBI Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/933260-the-substance/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|children of men|2006":{
 "id":9693,
@@ -7028,7 +7014,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/9693-children-of-men/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|full circle|2023":{
 "id":1172291,
@@ -7041,7 +7027,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1172291-full-circle/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|babygirl|2024":{
 "id":1097549,
@@ -7057,7 +7043,7 @@
 "The Roku Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1097549-babygirl/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ricky jay and his 52 assistants|1996":{
 "id":26775,
@@ -7069,7 +7055,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the last dance|2020":{
 "id":9816,
@@ -7085,7 +7071,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9816-save-the-last-dance/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the wild robot|2024":{
 "id":1184918,
@@ -7100,7 +7086,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1184918-the-wild-robot/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hundreds of beavers|2022":{
 "id":1019939,
@@ -7116,7 +7102,7 @@
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1019939-hundreds-of-beavers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nosferatu|2024":{
 "id":426063,
@@ -7130,7 +7116,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/426063-nosferatu/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a real pain|2024":{
 "id":1013850,
@@ -7141,11 +7127,10 @@
 "Drama"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1013850-a-real-pain/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the brutalist|2024":{
 "id":549509,
@@ -7160,7 +7145,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/549509-the-brutalist/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|speed|1994":{
 "id":1637,
@@ -7171,11 +7156,10 @@
 "Thriller"
 ],
 "providers":[
-"Disney+",
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1637-speed/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the redeem team|2022":{
 "id":1018648,
@@ -7188,7 +7172,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1018648-the-redeem-team/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|kneecap|2024":{
 "id":1180629,
@@ -7204,7 +7188,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1180629-kneecap/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the beast|2023":{
 "id":10020,
@@ -7219,7 +7203,7 @@
 "Bloodstream"
 ],
 "watch_link":"https://www.themoviedb.org/movie/10020-beauty-and-the-beast/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|flow|2024":{
 "id":823219,
@@ -7233,7 +7217,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/823219-straume/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a lien|2023":{
 "id":1118941,
@@ -7246,7 +7230,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1118941-a-lien/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i'm not a robot|2023":{
 "id":1178556,
@@ -7260,7 +7244,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1178556-ik-ben-geen-robot/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nickel boys|2024":{
 "id":1028196,
@@ -7274,7 +7258,7 @@
 "Prime Video"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1028196-nickel-boys/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|i'm still here|2024":{
 "id":1000837,
@@ -7288,7 +7272,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1000837-ainda-estou-aqui/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|anora|2024":{
 "id":1064213,
@@ -7303,7 +7287,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1064213-anora/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|a different man|2024":{
 "id":989662,
@@ -7319,7 +7303,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/989662-a-different-man/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|schindler's list|1993":{
 "id":424,
@@ -7333,7 +7317,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/424-schindler-s-list/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|problemista|2023":{
 "id":852247,
@@ -7348,7 +7332,7 @@
 "Fawesome"
 ],
 "watch_link":"https://www.themoviedb.org/movie/852247-problemista/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the mask|2023":{
 "id":854,
@@ -7360,7 +7344,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/854-the-mask/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|inheritance|2024":{
 "id":602147,
@@ -7376,7 +7360,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/602147-inheritance/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|never not yours|2024":{
 "id":1310890,
@@ -7390,7 +7374,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1310890-never-not-yours/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|if i tell you|2024":{
 "id":1327450,
@@ -7402,7 +7386,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|village keeper|2024":{
 "id":1293488,
@@ -7413,7 +7397,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the usual suspects|1995":{
 "id":629,
@@ -7429,7 +7413,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/629-the-usual-suspects/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|adolescence|2025":{
 "id":1478143,
@@ -7440,7 +7424,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the people's joker|2022":{
 "id":808482,
@@ -7456,7 +7440,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/808482-the-people-s-joker/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sicario|2015":{
 "id":273481,
@@ -7471,7 +7455,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/273481-sicario/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|star trek: first contact|1996":{
 "id":199,
@@ -7487,7 +7471,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/199-star-trek-first-contact/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|black mirror: hotel reverie|2025":{
 "missed":"2026-12-10"
@@ -7515,7 +7499,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1013154-hard-truths/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|burn after reading|2008":{
 "id":4944,
@@ -7527,7 +7511,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/4944-burn-after-reading/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sinners|2025":{
 "id":1233413,
@@ -7542,7 +7526,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1233413-sinners/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sing sing|2023":{
 "id":1155828,
@@ -7557,7 +7541,7 @@
 "History Vault"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1155828-sing-sing/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|presence|2024":{
 "id":1140535,
@@ -7572,7 +7556,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1140535-presence/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the handmaiden|2016":{
 "id":290098,
@@ -7586,7 +7570,7 @@
 "Prime Video"
 ],
 "watch_link":"https://www.themoviedb.org/movie/290098-agassi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bring her back|2025":{
 "id":1151031,
@@ -7601,15 +7585,14 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1151031-bring-her-back/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|friendship|2024":{
 "id":1239655,
 "poster":"/eikAu9gPJTQQmwFwa1zX5Hfz96P.jpg",
 "runtime":100,
 "genres":[
-"Comedy",
-"Drama"
+"Comedy"
 ],
 "providers":[
 "HBO Max Amazon Channel",
@@ -7617,7 +7600,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1239655-friendship/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|malcolm x|1992":{
 "id":1883,
@@ -7633,7 +7616,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1883-malcolm-x/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|28 years later|2025":{
 "id":1100988,
@@ -7647,7 +7630,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1100988-28-years-later/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|superman|2025":{
 "id":1061474,
@@ -7663,7 +7646,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1061474-superman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the phoenician scheme|2025":{
 "id":1137350,
@@ -7677,7 +7660,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1137350-the-phoenician-scheme/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|eddington|2025":{
 "id":648878,
@@ -7692,7 +7675,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/648878-eddington/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|raising arizona|1987":{
 "id":378,
@@ -7706,7 +7689,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/378-raising-arizona/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the life of chuck|2024":{
 "id":842924,
@@ -7721,7 +7704,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/842924-the-life-of-chuck/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the big lebowski|1998":{
 "id":115,
@@ -7735,7 +7718,7 @@
 "Pluto TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/115-the-big-lebowski/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hanna|2011":{
 "id":50456,
@@ -7747,7 +7730,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/50456-hanna/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|dazed and confused|1993":{
 "id":9571,
@@ -7762,7 +7745,7 @@
 "AMC+ Roku Premium Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9571-dazed-and-confused/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|groundhog day|1993":{
 "id":137,
@@ -7778,7 +7761,7 @@
 "Sony Pictures Core Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/137-groundhog-day/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|it's never over, jeff buckley|2025":{
 "id":1400381,
@@ -7793,7 +7776,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1400381-it-s-never-over-jeff-buckley/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|black bag|2025":{
 "id":1233575,
@@ -7807,7 +7790,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1233575-black-bag/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|jurassic park|1993":{
 "id":329,
@@ -7823,7 +7806,7 @@
 "Starz Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/329-jurassic-park/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|weapons|2025":{
 "id":1078605,
@@ -7839,7 +7822,7 @@
 "Howdy Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1078605-weapons/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|close encounters of the third kind|1977":{
 "id":840,
@@ -7855,7 +7838,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/840-close-encounters-of-the-third-kind/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|one battle after another|2025":{
 "id":1054867,
@@ -7871,7 +7854,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1054867-one-battle-after-another/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|night of the living dead|1968":{
 "id":10331,
@@ -7887,7 +7870,7 @@
 "JustWatch TV Plus"
 ],
 "watch_link":"https://www.themoviedb.org/movie/10331-night-of-the-living-dead/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|together|2025":{
 "id":1242011,
@@ -7902,7 +7885,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1242011-together/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the fly|1986":{
 "id":9426,
@@ -7912,11 +7895,9 @@
 "Horror",
 "Sci-fi"
 ],
-"providers":[
-"Disney+"
-],
+"providers":[],
 "watch_link":"https://www.themoviedb.org/movie/9426-the-fly/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the monkey|2025":{
 "id":1124620,
@@ -7931,7 +7912,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1124620-the-monkey/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the perfect neighbor|2025":{
 "id":1400782,
@@ -7945,7 +7926,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1400782-the-perfect-neighbor/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|election|1999":{
 "id":9451,
@@ -7961,7 +7942,7 @@
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/movie/9451-election/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the hurt locker|2008":{
 "id":12162,
@@ -7977,7 +7958,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/12162-the-hurt-locker/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|predator: badlands|2025":{
 "id":1242898,
@@ -7988,11 +7969,10 @@
 "Sci-fi"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1242898-predator-badlands/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sisu|2022":{
 "id":840326,
@@ -8008,7 +7988,7 @@
 "Tubi TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/840326-sisu/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|wake up dead man|2025":{
 "id":812583,
@@ -8022,7 +8002,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/812583-wake-up-dead-man-a-knives-out-mystery/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|die my love|2025":{
 "id":1033148,
@@ -8037,7 +8017,7 @@
 "MUBI Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1033148-die-my-love/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|kpop demon hunters|2025":{
 "id":803796,
@@ -8051,7 +8031,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/803796-kpop-demon-hunters/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|if i had legs i'd kick you|2025":{
 "id":1160360,
@@ -8065,7 +8045,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1160360-if-i-had-legs-i-d-kick-you/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|bugonia|2025":{
 "id":701387,
@@ -8079,7 +8059,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/701387-bugonia/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|task|2025":{
 "id":1524465,
@@ -8091,7 +8071,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|sorry, baby|2025":{
 "id":1205515,
@@ -8106,7 +8086,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1205515-sorry-baby/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|train dreams|2025":{
 "id":1241983,
@@ -8119,7 +8099,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1241983-train-dreams/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|8 mile|2002":{
 "id":65,
@@ -8134,7 +8114,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/movie/65-8-mile/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|marty supreme|2025":{
 "id":1317288,
@@ -8149,7 +8129,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1317288-marty-supreme/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|o brother, where art thou?|2000":{
 "id":134,
@@ -8164,7 +8144,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/134-o-brother-where-art-thou/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the secret agent|2025":{
 "id":1220564,
@@ -8179,7 +8159,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1220564-o-agente-secreto/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hedda|2025":{
 "id":997113,
@@ -8194,7 +8174,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/movie/997113-hedda/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|28 years later: the bone temple|2026":{
 "id":1272837,
@@ -8208,7 +8188,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1272837-28-years-later-the-bone-temple/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|birth|2004":{
 "id":10740,
@@ -8220,7 +8200,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/10740-birth/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|barton fink|1991":{
 "id":290,
@@ -8234,7 +8214,7 @@
 "Hoopla"
 ],
 "watch_link":"https://www.themoviedb.org/movie/290-barton-fink/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|hamnet|2025":{
 "id":858024,
@@ -8248,7 +8228,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/858024-hamnet/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|nirvanna the band the show the movie|2025":{
 "id":1154538,
@@ -8263,11 +8243,11 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1154538-nirvanna-the-band-the-show-the-movie/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|project hail mary|2026":{
 "id":687163,
-"poster":"/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+"poster":"/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
 "runtime":157,
 "genres":[
 "Sci-fi",
@@ -8279,7 +8259,7 @@
 "MGM+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/687163-project-hail-mary/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the drama|2026":{
 "id":1325734,
@@ -8294,7 +8274,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1325734-the-drama/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|no other choice|2025":{
 "id":639988,
@@ -8309,7 +8289,7 @@
 "Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/639988-eojjeolsugaeobsda/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|paralyzed by hope: the maria bamford story|2026":{
 "id":1596294,
@@ -8322,7 +8302,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1596294-paralyzed-by-hope-the-maria-bamford-story/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spirited away|2001":{
 "id":129,
@@ -8337,7 +8317,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|howl's moving castle|2004":{
 "id":4935,
@@ -8352,7 +8332,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4935-hauruno-dong-ku-cheng/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|redux redux|2025":{
 "id":1340110,
@@ -8366,7 +8346,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1340110-redux-redux/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|backrooms|2026":{
 "id":1083381,
@@ -8381,7 +8361,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1083381-backrooms/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|send help|2026":{
 "id":1198994,
@@ -8392,11 +8372,10 @@
 "Thriller"
 ],
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1198994-send-help/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|disclosure day|2026":{
 "id":1275779,
@@ -8410,7 +8389,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1275779-disclosure-day/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|obsession|2025":{
 "id":1339713,
@@ -8424,7 +8403,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1339713-obsession/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blue heron|2025":{
 "id":1184941,
@@ -8437,7 +8416,7 @@
 "Criterion Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1184941-blue-heron/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|roofman|2025":{
 "id":1242419,
@@ -8453,7 +8432,7 @@
 "MGM+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1242419-roofman/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|mother mary|2026":{
 "id":1102883,
@@ -8468,7 +8447,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1102883-mother-mary/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the plague|2025":{
 "id":1370814,
@@ -8484,7 +8463,7 @@
 "AMC+ Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1370814-the-plague/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|leviticus|2026":{
 "id":1564614,
@@ -8498,7 +8477,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1564614-leviticus/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the odyssey|2026":{
 "id":1368337,
@@ -8510,7 +8489,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|louis theroux: inside the manosphere|2026":{
 "id":1633264,
@@ -8523,7 +8502,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1633264-louis-theroux-inside-the-manosphere/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|teenage sex and death at camp miasma|2026":{
 "id":1240889,
@@ -8538,7 +8517,7 @@
 "MUBI Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1240889-teenage-sex-and-death-at-camp-miasma/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|spider-man: brand new day|2026":{
 "id":969681,
@@ -8550,7 +8529,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|ford v ferrari|2019":{
 "id":359724,
@@ -8561,12 +8540,12 @@
 "History"
 ],
 "providers":[
-"Disney+",
 "fuboTV",
-"YouTube TV"
+"YouTube TV",
+"FXNow"
 ],
 "watch_link":"https://www.themoviedb.org/movie/359724-ford-v-ferrari/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|blackberry|2023":{
 "id":1016084,
@@ -8582,7 +8561,7 @@
 "AMC Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1016084-blackberry/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|incendies|2010":{
 "id":46738,
@@ -8594,7 +8573,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/46738-incendies/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|coyote vs. acme|2026":{
 "id":1204680,
@@ -8606,7 +8585,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1204680-coyote-vs-acme/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|lincoln|2012":{
 "id":72976,
@@ -8620,7 +8599,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/movie/72976-lincoln/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the invite|2026":{
 "id":950028,
@@ -8635,7 +8614,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/950028-the-invite/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|resident evil|2026":{
 "id":1423191,
@@ -8647,7 +8626,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1423191-resident-evil/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the ring|2002":{
 "id":120,
@@ -8658,12 +8637,12 @@
 "Fantasy"
 ],
 "providers":[
-"fuboTV",
 "HBO Max Amazon Channel",
-"YouTube TV"
+"YouTube TV",
+"HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|primetime|2026":{
 "id":1375441,
@@ -8675,18 +8654,18 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1375441-primetime/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|you can see everything|2026":{
 "id":1765072,
-"poster":"/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+"poster":"/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
 "runtime":175,
 "genres":[
 "Documentary"
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|carrie|2026":{
 "id":7340,
@@ -8698,11 +8677,11 @@
 ],
 "providers":[
 "Prime Video",
-"MGM Plus",
-"Amazon Prime Video with Ads"
+"MGM Plus Roku Premium Channel",
+"MGM Plus"
 ],
 "watch_link":"https://www.themoviedb.org/movie/7340-carrie/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the christophers|2025":{
 "id":1400357,
@@ -8713,10 +8692,11 @@
 "Comedy"
 ],
 "providers":[
-"Hulu"
+"Hulu",
+"Kanopy"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1400357-the-christophers/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|buddy|2026":{
 "id":1514026,
@@ -8728,7 +8708,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/1514026-buddy/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|videodrome|1983":{
 "id":837,
@@ -8740,7 +8720,7 @@
 ],
 "providers":[],
 "watch_link":"https://www.themoviedb.org/movie/837-videodrome/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the dropout|2022":{
 "missed":"2026-12-10"
@@ -8755,7 +8735,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|the end of oak street|2026":{
 "id":1101383,
@@ -8770,7 +8750,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1101383-the-end-of-oak-street/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|wild horse nine|2026":{
 "id":891621,
@@ -8782,7 +8762,7 @@
 ],
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|marie antoinette|2006":{
 "id":1887,
@@ -8798,7 +8778,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/movie/1887-marie-antoinette/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|about time|2013":{
 "id":122906,
@@ -8812,7 +8792,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/122906-about-time/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "movie|psycho|1960":{
 "id":539,
@@ -8826,7 +8806,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/movie/539-psycho/watch?locale=US",
-"at":"2026-12-10"
+"at":"2026-12-17"
 },
 "tv|alien: earth":{
 "id":157239,
@@ -8844,7 +8824,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/157239-alien-earth/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -8869,7 +8849,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/tv/312697-jury-duty-presents-company-retreat/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{}
 },
 "tv|the dropout":{
@@ -8887,7 +8867,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/122066-the-dropout/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -8914,7 +8894,7 @@
 "Paramount Plus Essential"
 ],
 "watch_link":"https://www.themoviedb.org/tv/219971-the-agency/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -8944,7 +8924,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/tv/83867-andor/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 12,
@@ -8975,7 +8955,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/204284-the-rehearsal/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -9005,7 +8985,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/206828-dtf-st-louis/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -9030,7 +9010,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/287238-furious/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9057,7 +9037,7 @@
 "fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/tv/273247-the-lowdown/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9088,7 +9068,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/tv/291334-the-fall-and-rise-of-reggie-dinkins/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{}
 },
 "tv|east of eden":{
@@ -9105,7 +9085,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/258165-east-of-eden/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -9135,7 +9115,7 @@
 "NBC"
 ],
 "watch_link":"https://www.themoviedb.org/tv/215943-the-traitors/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "4":[
 12,
@@ -9162,11 +9142,10 @@
 },
 "providers":[
 "Apple TV",
-"Apple TV Amazon Channel",
-"Prime Video"
+"Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/95480-slow-horses/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -9261,7 +9240,7 @@
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/tv/14658-survivor/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "44":[
 13,
@@ -9336,7 +9315,7 @@
 "NBC"
 ],
 "watch_link":"https://www.themoviedb.org/tv/215943-the-traitors/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 11,
@@ -9360,7 +9339,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/285205-million-dollar-secret/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9392,7 +9371,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/tv/288673-carrie/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9418,7 +9397,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/250307-the-pitt/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 15,
@@ -9453,7 +9432,7 @@
 "YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/tv/136315-the-bear/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 10,
@@ -9498,7 +9477,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/275139-phony/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9521,11 +9500,10 @@
 "2":8
 },
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/69900-nirvanna-the-band-the-show/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9550,7 +9528,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/126308-shogun/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -9574,7 +9552,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/245256-say-nothing/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 9,
@@ -9603,7 +9581,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/124101-hacks/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 8,
@@ -9648,7 +9626,7 @@
 "NBC"
 ],
 "watch_link":"https://www.themoviedb.org/tv/215943-the-traitors/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 12,
@@ -9679,7 +9657,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/199318-bad-sisters/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -9713,7 +9691,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/60059-better-call-saul/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "3":[
 10,
@@ -9739,12 +9717,11 @@
 "6":17
 },
 "providers":[
-"Disney+",
 "Hulu",
 "fuboTV"
 ],
 "watch_link":"https://www.themoviedb.org/tv/4607-lost/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 24,
@@ -9770,7 +9747,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -9795,7 +9772,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/258902-english-teacher/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9823,7 +9800,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/60622-fargo/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "5":[
 10,
@@ -9856,7 +9833,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/94028-ripley/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9893,12 +9870,12 @@
 "18":10
 },
 "providers":[
-"Disney+",
 "Hulu",
-"fuboTV"
+"fuboTV",
+"YouTube TV"
 ],
 "watch_link":"https://www.themoviedb.org/tv/2710-it-s-always-sunny-in-philadelphia/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -9923,7 +9900,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/154385-beef/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -9947,7 +9924,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/157065-the-fall-of-the-house-of-usher/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -9971,7 +9948,7 @@
 },
 "providers":[],
 "watch_link":null,
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 182,
@@ -9996,7 +9973,7 @@
 "Amazon Prime Video Free with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/tv/222023-jury-duty/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10020,7 +9997,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/117303-lessons-in-chemistry/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10046,7 +10023,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/95215-reservation-dogs/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "3":[
 10,
@@ -10078,7 +10055,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/136311-shrinking/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10106,7 +10083,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/125988-silo/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10139,7 +10116,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/76331-succession/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "4":[
 10,
@@ -10170,7 +10147,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/100088-the-last-of-us/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 7,
@@ -10198,7 +10175,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/73107-barry/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{}
 },
 "tv|devs":{
@@ -10218,7 +10195,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/81349-devs/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10241,7 +10218,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/87739-the-queen-s-gambit/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -10266,7 +10243,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/85271-wandavision/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 9,
@@ -10291,7 +10268,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/115004-mare-of-easttown/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -10302,7 +10279,7 @@
 },
 "tv|loki":{
 "id":84958,
-"poster":"/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+"poster":"/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
 "genres":[
 "Drama",
 "Sci-fi"
@@ -10316,7 +10293,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/tv/84958-loki/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -10340,7 +10317,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/tv/88329-hawkeye/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -10365,7 +10342,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/102619-i-may-destroy-you/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 12,
@@ -10392,7 +10369,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/90972-station-eleven/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10415,7 +10392,7 @@
 "Disney+"
 ],
 "watch_link":"https://www.themoviedb.org/tv/128876-the-beatles-get-back/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 3,
@@ -10438,7 +10415,7 @@
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/156401-fleishman-is-in-trouble/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10461,7 +10438,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/241259-baby-reindeer/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -10486,7 +10463,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/79525-the-last-dance/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10510,7 +10487,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/249042-adolescence/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 4,
@@ -10537,7 +10514,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/228305-task/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -10565,7 +10542,7 @@
 "Paramount Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10597,7 +10574,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/54344-the-leftovers/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10632,7 +10609,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/79788-watchmen/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 9,
@@ -10656,11 +10633,10 @@
 "4":10
 },
 "providers":[
-"Disney+",
 "Hulu"
 ],
 "watch_link":"https://www.themoviedb.org/tv/65495-atlanta/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10692,7 +10668,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/tv/4608-30-rock/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 21,
@@ -10724,7 +10700,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1399-game-of-thrones/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
@@ -10770,7 +10746,7 @@
 "Amazon Prime Video with Ads"
 ],
 "watch_link":"https://www.themoviedb.org/tv/67070-fleabag/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -10800,7 +10776,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/225171-pluribus/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 9,
@@ -10824,7 +10800,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/87108-chernobyl/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{}
 },
 "tv|severance":{
@@ -10845,7 +10821,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/95396-severance/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 9,
@@ -10878,7 +10854,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/111803-the-white-lotus/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -10917,7 +10893,7 @@
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/46648-true-detective/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -10954,7 +10930,7 @@
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/tv/8592-parks-and-recreation/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 6,
@@ -10982,7 +10958,7 @@
 "Paramount Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1920-twin-peaks/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 8,
@@ -11006,7 +10982,7 @@
 "Netflix"
 ],
 "watch_link":"https://www.themoviedb.org/tv/97400-midnight-mass/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 7,
@@ -11032,7 +11008,7 @@
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/247767-the-studio/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "2":[
 10,
@@ -11058,7 +11034,7 @@ null
 "Apple TV Amazon Channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/112211-platonic/watch?locale=US",
-"at":"2026-12-10",
+"at":"2026-12-17",
 "season_runtime":{
 "1":[
 10,
