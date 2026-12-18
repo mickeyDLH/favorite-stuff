@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-17",
+"updated":"2026-12-18",
 "entries":[
 {
 "date":"2026-12-05",
@@ -4928,6 +4928,26 @@
 "link":"https://letterboxd.com/mickeypearson/film/sleepaway-camp/",
 "review":"Had to see this after watching Teenage Sex &amp; Death at Camp Miasma.\n\nRiding high after that, this movie certainly benefited from my incredible mood.",
 "tmdb_id":"13567"
+},
+{
+"date":"2026-12-17",
+"title":"Dune: Part Two",
+"year":"2024",
+"rating":4.5,
+"rewatch":true,
+"link":"https://letterboxd.com/mickeypearson/film/dune-part-two/",
+"review":"Watching with Leif",
+"tmdb_id":"693134"
+},
+{
+"date":"2026-12-17",
+"title":"Dune",
+"year":"2021",
+"rating":4.5,
+"rewatch":true,
+"link":"https://letterboxd.com/mickeypearson/film/dune-2021/",
+"review":"Watching with Leif, who somehow has never seen these movies",
+"tmdb_id":"438631"
 }
 ]
 }
