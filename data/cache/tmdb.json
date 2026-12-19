@@ -11312,5 +11312,17 @@ null
 27
 ]
 }
+},
+"movie|dune: part three|2026":{
+"id":1170608,
+"poster":"/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+"runtime":151,
+"genres":[
+"Sci-fi",
+"Adventure"
+],
+"providers":[],
+"watch_link":"https://www.themoviedb.org/movie/1170608-dune-part-three/watch?locale=US",
+"at":"2026-12-19"
 }
 }

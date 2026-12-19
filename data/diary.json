@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-18",
+"updated":"2026-12-19",
 "entries":[
 {
 "date":"2026-12-05",
@@ -4948,6 +4948,16 @@
 "link":"https://letterboxd.com/mickeypearson/film/dune-2021/",
 "review":"Watching with Leif, who somehow has never seen these movies",
 "tmdb_id":"438631"
+},
+{
+"date":"2026-12-18",
+"title":"Dune: Part Three",
+"year":"2026",
+"rating":4.0,
+"rewatch":false,
+"link":"https://letterboxd.com/mickeypearson/film/dune-part-three/",
+"review":"As visually stunning as the other two, with fantastic VFX and production design.\n\nThematically, I love how these continue to drive home “absolute power corrupts absolutely.”\n\nMy favorite kind of blockbuster.",
+"tmdb_id":"1170608"
 }
 ]
 }
