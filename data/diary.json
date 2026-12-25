@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-24",
+"updated":"2026-12-25",
 "entries":[
 {
 "date":"2026-12-05",
@@ -4988,6 +4988,16 @@
 "link":"https://letterboxd.com/mickeypearson/film/the-blair-witch-project/",
 "review":null,
 "tmdb_id":"2667"
+},
+{
+"date":"2026-12-24",
+"title":"Die Hard",
+"year":"1988",
+"rating":4.0,
+"rewatch":true,
+"link":"https://letterboxd.com/mickeypearson/film/die-hard/",
+"review":"This movie rocks, even at 1/4 volume with concurrent family Christmas events.",
+"tmdb_id":"562"
 }
 ]
 }
