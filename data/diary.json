@@ -1,5 +1,5 @@
 {
-"updated":"2026-12-25",
+"updated":"2026-12-26",
 "entries":[
 {
 "date":"2026-12-05",
@@ -4998,6 +4998,16 @@
 "link":"https://letterboxd.com/mickeypearson/film/die-hard/",
 "review":"This movie rocks, even at 1/4 volume with concurrent family Christmas events.",
 "tmdb_id":"562"
+},
+{
+"date":"2026-12-25",
+"title":"The Secret Life of Walter Mitty",
+"year":"2013",
+"rating":2.5,
+"rewatch":true,
+"link":"https://letterboxd.com/mickeypearson/film/the-secret-life-of-walter-mitty-2013/",
+"review":"Very good movie to watch at Christmas, with an audience seeking compromise.",
+"tmdb_id":"116745"
 }
 ]
 }
