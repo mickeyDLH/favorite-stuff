@@ -5575,12 +5575,11 @@
 "Drama"
 ],
 "providers":[
-"AMC+ Amazon Channel",
 "Shudder Amazon Channel",
 "Shudder Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/movie/4689-bogsuneun-naui-geos/watch?locale=US",
-"at":"2026-12-25"
+"at":"2027-01-01"
 },
 "movie|lady vengeance|2005":{
 "id":4550,
@@ -11066,7 +11065,7 @@ null
 "Paramount Plus Premium"
 ],
 "watch_link":"https://www.themoviedb.org/tv/117488-yellowjackets/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 10,
@@ -11100,7 +11099,7 @@ null
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1438-the-wire/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 13,
@@ -11130,7 +11129,7 @@ null
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1398-the-sopranos/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 13,
@@ -11158,7 +11157,7 @@ null
 "HBO Max"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1274-six-feet-under/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 13,
@@ -11189,7 +11188,7 @@ null
 "Paramount Plus Apple TV channel"
 ],
 "watch_link":"https://www.themoviedb.org/tv/1972-battlestar-galactica/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 13,
@@ -11219,7 +11218,7 @@ null
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/tv/18347-community/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 25,
@@ -11270,7 +11269,7 @@ null
 "Peacock"
 ],
 "watch_link":"https://www.themoviedb.org/tv/66573-the-good-place/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 13,
@@ -11297,7 +11296,7 @@ null
 "Philo"
 ],
 "watch_link":"https://www.themoviedb.org/tv/17287-party-down/watch?locale=US",
-"at":"2026-12-25",
+"at":"2027-01-01",
 "season_runtime":{
 "1":[
 10,
